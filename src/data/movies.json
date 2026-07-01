@@ -1,0 +1,3617 @@
+[
+  {
+    "id": "tt0111161",
+    "title": "The Shawshank Redemption",
+    "year": 1994,
+    "runtime": 142,
+    "rating": 8.7,
+    "genres": [
+      "Drama",
+      "Crime"
+    ],
+    "overview": "Imprisoned in the 1940s for the double murder of his wife and her lover, upstanding banker Andy Dufresne begins a new life at the Shawshank prison, where he puts his accounting skills to work for an amoral warden. During his long stretch in prison, Dufresne comes to be admired by the other inmates -- including an older prisoner named Red -- for his integrity and unquenchable sense of hope.",
+    "poster": "https://image.tmdb.org/t/p/w500/9cqNxx0GxF0bflZmeSMuL5tnGzr.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/zfbjgQE1uSd9wiPTX4VzsLi0rGG.jpg",
+    "badge": "Top Rated",
+    "trailerKey": "PLl99DlL6b4",
+    "cast": [
+      "Tim Robbins",
+      "Morgan Freeman",
+      "Bob Gunton",
+      "William Sadler",
+      "Clancy Brown"
+    ]
+  },
+  {
+    "id": "tt0068646",
+    "title": "The Godfather",
+    "year": 1972,
+    "runtime": 175,
+    "rating": 8.7,
+    "genres": [
+      "Drama",
+      "Crime"
+    ],
+    "overview": "Spanning the years 1945 to 1955, a chronicle of the fictional Italian-American Corleone crime family. When organized crime family patriarch, Vito Corleone barely survives an attempt on his life, his youngest son, Michael steps in to take care of the would-be killers, launching a campaign of bloody revenge.",
+    "poster": "https://image.tmdb.org/t/p/w500/3bhkrj58Vtu7enYsRolD1fZdja1.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/ejdD20cdHNFAYAN2DlqPToXKyzx.jpg",
+    "badge": "Top Rated",
+    "trailerKey": "Ew9ngL1GZvs",
+    "cast": [
+      "Marlon Brando",
+      "Al Pacino",
+      "James Caan",
+      "Robert Duvall",
+      "Richard S. Castellano"
+    ]
+  },
+  {
+    "id": "tt0468569",
+    "title": "The Dark Knight",
+    "year": 2008,
+    "runtime": 152,
+    "rating": 8.5,
+    "genres": [
+      "Action",
+      "Crime",
+      "Thriller"
+    ],
+    "overview": "Batman raises the stakes in his war on crime. With the help of Lt. Jim Gordon and District Attorney Harvey Dent, Batman sets out to dismantle the remaining criminal organizations that plague the streets. The partnership proves to be effective, but they soon find themselves prey to a reign of chaos unleashed by a rising criminal mastermind known to the terrified citizens of Gotham as the Joker.",
+    "poster": "https://image.tmdb.org/t/p/w500/qJ2tW6WMUDux911r6m7haRef0WH.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/cfT29Im5VDvjE0RpyKOSdCKZal7.jpg",
+    "badge": "Trending",
+    "trailerKey": "_PZpmTj1Q8Q",
+    "cast": [
+      "Christian Bale",
+      "Heath Ledger",
+      "Aaron Eckhart",
+      "Michael Caine",
+      "Maggie Gyllenhaal"
+    ]
+  },
+  {
+    "id": "tt0071562",
+    "title": "The Godfather Part II",
+    "year": 1974,
+    "runtime": 202,
+    "rating": 8.6,
+    "genres": [
+      "Drama",
+      "Crime"
+    ],
+    "overview": "In the continuing saga of the Corleone crime family, a young Vito Corleone grows up in Sicily and in 1910s New York. In the 1950s, Michael Corleone attempts to expand the family business into Las Vegas, Hollywood and Cuba.",
+    "poster": "https://image.tmdb.org/t/p/w500/hek3koDUyRQk7FIhPXsa6mT2Zc3.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/kGzFbGhp99zva6oZODW5atUtnqi.jpg",
+    "badge": "Top Rated",
+    "trailerKey": "9O1Iy9od7-A",
+    "cast": [
+      "Al Pacino",
+      "Robert Duvall",
+      "Diane Keaton",
+      "Robert De Niro",
+      "John Cazale"
+    ]
+  },
+  {
+    "id": "tt0050083",
+    "title": "12 Angry Men",
+    "year": 1957,
+    "runtime": 97,
+    "rating": 8.6,
+    "genres": [
+      "Drama"
+    ],
+    "overview": "The defense and the prosecution have rested and the jury is filing into the jury room to decide if a young Spanish-American is guilty or innocent of murdering his father. What begins as an open and shut case soon becomes a mini-drama of each of the jurors' prejudices and preconceptions about the trial, the accused, and each other.",
+    "poster": "https://image.tmdb.org/t/p/w500/zhG3vKWyDRaZYoaww1UVAi29T9h.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/qqHQsStV6exghCM7zbObuYBiYxw.jpg",
+    "badge": "Top Rated",
+    "trailerKey": "TEN-2uTi2c0",
+    "cast": [
+      "Martin Balsam",
+      "John Fiedler",
+      "Lee J. Cobb",
+      "E.G. Marshall",
+      "Jack Klugman"
+    ]
+  },
+  {
+    "id": "tt0108052",
+    "title": "Schindler's List",
+    "year": 1993,
+    "runtime": 195,
+    "rating": 8.6,
+    "genres": [
+      "Drama",
+      "History",
+      "War"
+    ],
+    "overview": "The true story of how businessman Oskar Schindler saved over a thousand Jewish lives from the Nazis while they worked as slaves in his factory during World War II.",
+    "poster": "https://image.tmdb.org/t/p/w500/sF1U4EUQS8YHUYjNl3pMGNIQyr0.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/zb6fM1CX41D9rF9hdgclu0peUmy.jpg",
+    "badge": "Top Rated",
+    "trailerKey": "v0RB-3sWbBA",
+    "cast": [
+      "Liam Neeson",
+      "Ben Kingsley",
+      "Ralph Fiennes",
+      "Caroline Goodall",
+      "Jonathan Sagall"
+    ]
+  },
+  {
+    "id": "tt0167260",
+    "title": "The Lord of the Rings: The Return of the King",
+    "year": 2003,
+    "runtime": 201,
+    "rating": 8.5,
+    "genres": [
+      "Adventure",
+      "Fantasy",
+      "Action"
+    ],
+    "overview": "As armies mass for a final battle that will decide the fate of the world--and powerful, ancient forces of Light and Dark compete to determine the outcome--one member of the Fellowship of the Ring is revealed as the noble heir to the throne of the Kings of Men. Yet, the sole hope for triumph over evil lies with a brave hobbit, Frodo, who, accompanied by his loyal friend Sam and the hideous, wretched Gollum, ventures deep into the very dark heart of Mordor on his seemingly impossible quest to destroy the Ring of Power.​",
+    "poster": "https://image.tmdb.org/t/p/w500/rCzpDGLbOoPwLjy3OAm5NUPOTrC.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/2u7zbn8EudG6kLlBzUYqP8RyFU4.jpg",
+    "badge": "Trending",
+    "trailerKey": "zckJCxYxn1g",
+    "cast": [
+      "Elijah Wood",
+      "Ian McKellen",
+      "Viggo Mortensen",
+      "Sean Astin",
+      "Andy Serkis"
+    ]
+  },
+  {
+    "id": "tt0110912",
+    "title": "Pulp Fiction",
+    "year": 1994,
+    "runtime": 154,
+    "rating": 8.5,
+    "genres": [
+      "Thriller",
+      "Crime",
+      "Comedy"
+    ],
+    "overview": "A burger-loving hit man, his philosophical partner, a drug-addled gangster's moll and a washed-up boxer converge in this sprawling, comedic crime caper. Their adventures unfurl in three stories that ingeniously trip back and forth in time.",
+    "poster": "https://image.tmdb.org/t/p/w500/vQWk5YBFWF4bZaofAbv0tShwBvQ.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/suaEOtk1N1sgg2MTM7oZd2cfVp3.jpg",
+    "badge": "Top Rated",
+    "trailerKey": "tGpTpVyI_OQ",
+    "cast": [
+      "John Travolta",
+      "Samuel L. Jackson",
+      "Uma Thurman",
+      "Bruce Willis",
+      "Ving Rhames"
+    ]
+  },
+  {
+    "id": "tt0060196",
+    "title": "The Good, the Bad and the Ugly",
+    "year": 1966,
+    "runtime": 161,
+    "rating": 8.5,
+    "genres": [
+      "Western"
+    ],
+    "overview": "While the Civil War rages on between the Union and the Confederacy, three men – a quiet loner, a ruthless hitman, and a Mexican bandit – comb the American Southwest in search of a strongbox containing $200,000 in stolen gold.",
+    "poster": "https://image.tmdb.org/t/p/w500/bX2xnavhMYjWDoZp1VM6VnU1xwe.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/Adrip2Jqzw56KeuV2nAxucKMNXA.jpg",
+    "badge": "Top Rated",
+    "trailerKey": "WCnRSl24FPA",
+    "cast": [
+      "Clint Eastwood",
+      "Eli Wallach",
+      "Lee Van Cleef",
+      "Aldo Giuffrè",
+      "Luigi Pistilli"
+    ]
+  },
+  {
+    "id": "tt0120737",
+    "title": "The Lord of the Rings: The Fellowship of the Ring",
+    "year": 2001,
+    "runtime": 179,
+    "rating": 8.4,
+    "genres": [
+      "Adventure",
+      "Fantasy",
+      "Action"
+    ],
+    "overview": "Young hobbit Frodo Baggins, after inheriting a mysterious ring from his uncle Bilbo, must leave his home in order to keep it from falling into the hands of its evil creator. Along the way, a fellowship is formed to protect the ringbearer and make sure that the ring arrives at its final destination: Mt. Doom, the only place where it can be destroyed.",
+    "poster": "https://image.tmdb.org/t/p/w500/6oom5QYQ2yQTMJIbnvbkBL9cHo6.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/oiwc338EoBgS4sEI2ixAny4KQKg.jpg",
+    "badge": "Top Rated",
+    "trailerKey": "_nZdmwHrcnw",
+    "cast": [
+      "Elijah Wood",
+      "Ian McKellen",
+      "Viggo Mortensen",
+      "Sean Astin",
+      "Ian Holm"
+    ]
+  },
+  {
+    "id": "tt0137523",
+    "title": "Fight Club",
+    "year": 1999,
+    "runtime": 139,
+    "rating": 8.4,
+    "genres": [
+      "Drama",
+      "Thriller"
+    ],
+    "overview": "A ticking-time-bomb insomniac and a slippery soap salesman channel primal male aggression into a shocking new form of therapy. Their concept catches on, with underground \"fight clubs\" forming in every town, until an eccentric gets in the way and ignites an out-of-control spiral toward oblivion.",
+    "poster": "https://image.tmdb.org/t/p/w500/jSziioSwPVrOy9Yow3XhWIBDjq1.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/c6OLXfKAk5BKeR6broC8pYiCquX.jpg",
+    "badge": "Top Rated",
+    "trailerKey": "dfeUzm6KF4g",
+    "cast": [
+      "Edward Norton",
+      "Brad Pitt",
+      "Helena Bonham Carter",
+      "Meat Loaf",
+      "Jared Leto"
+    ]
+  },
+  {
+    "id": "tt0109830",
+    "title": "Forrest Gump",
+    "year": 1994,
+    "runtime": 142,
+    "rating": 8.5,
+    "genres": [
+      "Comedy",
+      "Drama",
+      "Romance"
+    ],
+    "overview": "A man with a low IQ has accomplished great things in his life and been present during significant historic events—in each case, far exceeding what anyone imagined he could do. But despite all he has achieved, his one true love eludes him.",
+    "poster": "https://image.tmdb.org/t/p/w500/Cw4hIUIAmSYfK9QfaUW5igp9La.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/66Kn4XWhkuPkJxOJyPEx4U2CUfN.jpg",
+    "badge": "Trending",
+    "trailerKey": "Mj9IA9tTfio",
+    "cast": [
+      "Tom Hanks",
+      "Robin Wright",
+      "Gary Sinise",
+      "Sally Field",
+      "Mykelti Williamson"
+    ]
+  },
+  {
+    "id": "tt0073486",
+    "title": "One Flew Over the Cuckoo's Nest",
+    "year": 1975,
+    "runtime": 135,
+    "rating": 8.4,
+    "genres": [
+      "Drama"
+    ],
+    "overview": "A petty criminal fakes insanity to serve his sentence in a mental ward rather than prison. He soon finds himself as a leader to the other patients—and an enemy to the cruel, domineering nurse who runs the ward.",
+    "poster": "https://image.tmdb.org/t/p/w500/kjWsMh72V6d8KRLV4EOoSJLT1H7.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/vMylmakO2K9cZexNUze8wa9muJp.jpg",
+    "badge": "Top Rated",
+    "trailerKey": "F4da9uRIg8c",
+    "cast": [
+      "Jack Nicholson",
+      "Brad Dourif",
+      "Louise Fletcher",
+      "Danny DeVito",
+      "William Redfield"
+    ]
+  },
+  {
+    "id": "tt0133093",
+    "title": "The Matrix",
+    "year": 1999,
+    "runtime": 136,
+    "rating": 8.2,
+    "genres": [
+      "Action",
+      "Science Fiction"
+    ],
+    "overview": "Set in the 22nd century, The Matrix tells the story of a computer hacker who joins a group of underground insurgents fighting the vast and powerful computers who now rule the earth.",
+    "poster": "https://image.tmdb.org/t/p/w500/dXNAPwY7VrqMAo51EKhhCJfaGb5.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/tlm8UkiQsitc8rSuIAscQDCnP8d.jpg",
+    "badge": "Top Rated",
+    "trailerKey": "FVI84Dfx2-I",
+    "cast": [
+      "Keanu Reeves",
+      "Laurence Fishburne",
+      "Carrie-Anne Moss",
+      "Hugo Weaving",
+      "Gloria Foster"
+    ]
+  },
+  {
+    "id": "tt0099685",
+    "title": "GoodFellas",
+    "year": 1990,
+    "runtime": 145,
+    "rating": 8.5,
+    "genres": [
+      "Drama",
+      "Crime"
+    ],
+    "overview": "The true story of Henry Hill, a half-Irish, half-Sicilian Brooklyn kid who is adopted by neighbourhood gangsters at an early age and climbs the ranks of a Mafia family under the guidance of Jimmy Conway.",
+    "poster": "https://image.tmdb.org/t/p/w500/9OkCLM73MIU2CrKZbqiT8Ln1wY2.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/gILte6Zd7m1YneIr6MVhh30S9pr.jpg",
+    "badge": "Top Rated",
+    "trailerKey": "PTBRNXGQR9Q",
+    "cast": [
+      "Robert De Niro",
+      "Ray Liotta",
+      "Joe Pesci",
+      "Lorraine Bracco",
+      "Paul Sorvino"
+    ]
+  },
+  {
+    "id": "tt0167261",
+    "title": "The Lord of the Rings: The Two Towers",
+    "year": 2002,
+    "runtime": 179,
+    "rating": 8.4,
+    "genres": [
+      "Adventure",
+      "Fantasy",
+      "Action"
+    ],
+    "overview": "Frodo Baggins and the other members of the Fellowship continue on their sacred quest to destroy the One Ring--but on separate paths. Their destinies lie at two towers--Orthanc Tower in Isengard, where the corrupt wizard Saruman awaits, and Sauron's fortress at Barad-dur, deep within the dark lands of Mordor. Frodo and Sam are trekking to Mordor to destroy the One Ring of Power while Gimli, Legolas and Aragorn search for the orc-captured Merry and Pippin. All along, nefarious wizard Saruman awaits the Fellowship members at the Orthanc Tower in Isengard.",
+    "poster": "https://image.tmdb.org/t/p/w500/5VTN0pR8gcqV3EPUHHfMGnJYN9L.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/6G73mNyooWAEQTpckPSnFxFoNmc.jpg",
+    "badge": "Top Rated",
+    "trailerKey": "nuTU5XcZTLA",
+    "cast": [
+      "Elijah Wood",
+      "Ian McKellen",
+      "Viggo Mortensen",
+      "Sean Astin",
+      "Andy Serkis"
+    ]
+  },
+  {
+    "id": "tt0080684",
+    "title": "The Empire Strikes Back",
+    "year": 1980,
+    "runtime": 124,
+    "rating": 8.4,
+    "genres": [
+      "Adventure",
+      "Action",
+      "Science Fiction"
+    ],
+    "overview": "The epic saga continues as Luke Skywalker, in hopes of defeating the evil Galactic Empire, learns the ways of the Jedi from aging master Yoda. But Darth Vader is more determined than ever to capture Luke. Meanwhile, rebel leader Princess Leia, cocky Han Solo, Chewbacca, and droids C-3PO and R2-D2 are thrown into various stages of capture, betrayal and despair.",
+    "poster": "https://image.tmdb.org/t/p/w500/nNAeTmF4CtdSgMDplXTDPOpYzsX.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/k9pshruhCpJAdH9RaGJO6jaWQ4X.jpg",
+    "badge": "Top Rated",
+    "trailerKey": "vU6L3jXt2r8",
+    "cast": [
+      "Mark Hamill",
+      "Harrison Ford",
+      "Carrie Fisher",
+      "Billy Dee Williams",
+      "Anthony Daniels"
+    ]
+  },
+  {
+    "id": "tt0816692",
+    "title": "Interstellar",
+    "year": 2014,
+    "runtime": 169,
+    "rating": 8.5,
+    "genres": [
+      "Adventure",
+      "Drama",
+      "Science Fiction"
+    ],
+    "overview": "The adventures of a group of explorers who make use of a newly discovered wormhole to surpass the limitations on human space travel and conquer the vast distances involved in an interstellar voyage.",
+    "poster": "https://image.tmdb.org/t/p/w500/yQvGrMoipbRoddT0ZR8tPoR7NfX.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/2ssWTSVklAEc98frZUQhgtGHx7s.jpg",
+    "badge": "Top Rated",
+    "trailerKey": "LY19rHKAaAg",
+    "cast": [
+      "Matthew McConaughey",
+      "Anne Hathaway",
+      "Michael Caine",
+      "Jessica Chastain",
+      "Casey Affleck"
+    ]
+  },
+  {
+    "id": "tt0054215",
+    "title": "Psycho",
+    "year": 1960,
+    "runtime": 109,
+    "rating": 8.4,
+    "genres": [
+      "Horror",
+      "Thriller",
+      "Mystery"
+    ],
+    "overview": "When larcenous real estate clerk Marion Crane goes on the lam with a wad of cash and hopes of starting a new life, she ends up at the notorious Bates Motel, where manager Norman Bates cares for his housebound mother.",
+    "poster": "https://image.tmdb.org/t/p/w500/yz4QVqPx3h1hD1DfqqQkCq3rmxW.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/mufF1aYvwdpKerhq5R1YrVcbJLY.jpg",
+    "badge": "Top Rated",
+    "trailerKey": "D90QhegiVvo",
+    "cast": [
+      "Anthony Perkins",
+      "Janet Leigh",
+      "Vera Miles",
+      "John Gavin",
+      "Martin Balsam"
+    ]
+  },
+  {
+    "id": "tt0034583",
+    "title": "Casablanca",
+    "year": 1943,
+    "runtime": 102,
+    "rating": 8.1,
+    "genres": [
+      "Drama",
+      "Romance"
+    ],
+    "overview": "In Casablanca, Morocco in December 1941, a cynical American expatriate meets a former lover, with unforeseen complications.",
+    "poster": "https://image.tmdb.org/t/p/w500/lGCEKlJo2CnWydQj7aamY7s1S7Q.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/87wqeMeUeMRLjsE1IWNKJcPlpuC.jpg",
+    "badge": "Top Rated",
+    "trailerKey": "MF7JH_54d8c",
+    "cast": [
+      "Humphrey Bogart",
+      "Ingrid Bergman",
+      "Paul Henreid",
+      "Claude Rains",
+      "Conrad Veidt"
+    ]
+  },
+  {
+    "id": "tt2582802",
+    "title": "Whiplash",
+    "year": 2014,
+    "runtime": 107,
+    "rating": 8.4,
+    "genres": [
+      "Drama",
+      "Music",
+      "Thriller"
+    ],
+    "overview": "Under the direction of a ruthless instructor, a talented young drummer begins to pursue perfection at any cost, even his humanity.",
+    "poster": "https://image.tmdb.org/t/p/w500/7fn624j5lj3xTme2SgiLCeuedmO.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/wbQa0EnWUyRzQ5d1pHLNRlmsCUP.jpg",
+    "badge": "Trending",
+    "trailerKey": "Q7kZy3T6vRM",
+    "cast": [
+      "Miles Teller",
+      "J.K. Simmons",
+      "Paul Reiser",
+      "Melissa Benoist",
+      "Austin Stowell"
+    ]
+  },
+  {
+    "id": "tt0114369",
+    "title": "Se7en",
+    "year": 1995,
+    "runtime": 127,
+    "rating": 8.4,
+    "genres": [
+      "Crime",
+      "Mystery",
+      "Thriller"
+    ],
+    "overview": "Two homicide detectives are on a desperate hunt for a serial killer whose crimes are based on the \"seven deadly sins\" in this dark and haunting film that takes viewers from the tortured remains of one victim to the next. The seasoned Det. Somerset researches each sin in an effort to get inside the killer's mind, while his novice partner, Mills, scoffs at his efforts to unravel the case.",
+    "poster": "https://image.tmdb.org/t/p/w500/191nKfP0ehp3uIvWqgPbFmI4lv9.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/i5H7zusQGsysGQ8i6P361Vnr0n2.jpg",
+    "badge": "Top Rated",
+    "trailerKey": "KPOuJGkpblk",
+    "cast": [
+      "Morgan Freeman",
+      "Brad Pitt",
+      "Gwyneth Paltrow",
+      "John Cassini",
+      "Peter Crombie"
+    ]
+  },
+  {
+    "id": "tt0114814",
+    "title": "The Usual Suspects",
+    "year": 1995,
+    "runtime": 106,
+    "rating": 8.2,
+    "genres": [
+      "Drama",
+      "Crime",
+      "Thriller"
+    ],
+    "overview": "Held in an L.A. interrogation room, Verbal Kint attempts to convince the feds that a mythic crime lord, Keyser Soze, not only exists, but was also responsible for drawing him and his four partners into a multi-million dollar heist that ended with an explosion in San Pedro harbor – leaving few survivors. Verbal lures his interrogators with an incredible story of the crime lord's almost supernatural prowess.",
+    "poster": "https://image.tmdb.org/t/p/w500/99X2SgyFunJFXGAYnDv3sb9pnUD.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/hy0Hx9fMPk2fmw26Li60z1S2giU.jpg",
+    "badge": "Top Rated",
+    "trailerKey": "jM3jrHGAsIE",
+    "cast": [
+      "Stephen Baldwin",
+      "Gabriel Byrne",
+      "Benicio del Toro",
+      "Kevin Pollak",
+      "Kevin Spacey"
+    ]
+  },
+  {
+    "id": "tt0102926",
+    "title": "The Silence of the Lambs",
+    "year": 1991,
+    "runtime": 119,
+    "rating": 8.3,
+    "genres": [
+      "Crime",
+      "Thriller",
+      "Drama"
+    ],
+    "overview": "Clarice Starling is a top student at the FBI's training academy.  Jack Crawford wants Clarice to interview Dr. Hannibal Lecter, a brilliant psychiatrist who is also a violent psychopath, serving life behind bars for various acts of murder and cannibalism.  Crawford believes that Lecter may have insight into a case and that Starling, as an attractive young woman, may be just the bait to draw him out.",
+    "poster": "https://image.tmdb.org/t/p/w500/uS9m8OBk1A8eM9I042bx8XXpqAq.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/aYcnDyLMnpKce1FOYUpZrXtgUye.jpg",
+    "badge": "Top Rated",
+    "trailerKey": "6iB21hsprAQ",
+    "cast": [
+      "Jodie Foster",
+      "Anthony Hopkins",
+      "Scott Glenn",
+      "Ted Levine",
+      "Anthony Heald"
+    ]
+  },
+  {
+    "id": "tt0038650",
+    "title": "It's a Wonderful Life",
+    "year": 1946,
+    "runtime": 131,
+    "rating": 8.3,
+    "genres": [
+      "Drama",
+      "Family",
+      "Fantasy"
+    ],
+    "overview": "George Bailey has spent his entire life giving to the people of Bedford Falls.  All that prevents rich skinflint Mr. Potter from taking over the entire town is George's modest building and loan company.  But on Christmas Eve the business's $8,000 is lost and George's troubles begin.",
+    "poster": "https://image.tmdb.org/t/p/w500/bSqt9rhDZx1Q7UZ86dBPKdNomp2.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/3q35nBLCIdEbxYfsr7D5ocYQXKz.jpg",
+    "badge": "Top Rated",
+    "trailerKey": "iLR3gZrU2Xo",
+    "cast": [
+      "James Stewart",
+      "Donna Reed",
+      "Lionel Barrymore",
+      "Thomas Mitchell",
+      "Henry Travers"
+    ]
+  },
+  {
+    "id": "tt0118799",
+    "title": "Life Is Beautiful",
+    "year": 1997,
+    "runtime": 116,
+    "rating": 8.4,
+    "genres": [
+      "Comedy",
+      "Drama"
+    ],
+    "overview": "A touching story of an Italian book seller of Jewish ancestry who lives in his own little fairy tale. His creative and happy life would come to an abrupt halt when his entire family is deported to a concentration camp during World War II. While locked up he tries to convince his son that the whole thing is just a game.",
+    "poster": "https://image.tmdb.org/t/p/w500/6tEJnof1DKWPnl5lzkjf0FVv7oB.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/6aNKD81RHR1DqUUa8kOZ1TBY1Lp.jpg",
+    "badge": "Top Rated",
+    "trailerKey": "pAYEQP8gx3w",
+    "cast": [
+      "Roberto Benigni",
+      "Nicoletta Braschi",
+      "Giorgio Cantarini",
+      "Giustino Durano",
+      "Sergio Bini Bustric"
+    ]
+  },
+  {
+    "id": "tt0120815",
+    "title": "Saving Private Ryan",
+    "year": 1998,
+    "runtime": 169,
+    "rating": 8.2,
+    "genres": [
+      "War",
+      "Drama",
+      "History"
+    ],
+    "overview": "As U.S. troops storm the beaches of Normandy, three brothers lie dead on the battlefield, with a fourth trapped behind enemy lines. Ranger captain John Miller and seven men are tasked with penetrating German-held territory and bringing the boy home.",
+    "poster": "https://image.tmdb.org/t/p/w500/uqx37cS8cpHg8U35f9U5IBlrCV3.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/bdD39MpSVhKjxarTxLSfX6baoMP.jpg",
+    "badge": "Trending",
+    "trailerKey": "RYExstiQlLc",
+    "cast": [
+      "Tom Hanks",
+      "Tom Sizemore",
+      "Edward Burns",
+      "Barry Pepper",
+      "Adam Goldberg"
+    ]
+  },
+  {
+    "id": "tt0245429",
+    "title": "Spirited Away",
+    "year": 2001,
+    "runtime": 125,
+    "rating": 8.5,
+    "genres": [
+      "Animation",
+      "Family",
+      "Fantasy"
+    ],
+    "overview": "A young girl, Chihiro, becomes trapped in a strange new world of spirits. When her parents undergo a mysterious transformation, she must call upon the courage she never knew she had to free her family.",
+    "poster": "https://image.tmdb.org/t/p/w500/39wmItIWsg5sZMyRUHLkWBcuVCM.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/dyJvKsNs2KP8qQnAXbRwDjblViy.jpg",
+    "badge": "Top Rated",
+    "trailerKey": "GAp2_0JJskk",
+    "cast": [
+      "Rumi Hiiragi",
+      "Miyu Irino",
+      "Mari Natsuki",
+      "Takashi Naito",
+      "Yasuko Sawaguchi"
+    ]
+  },
+  {
+    "id": "tt0110357",
+    "title": "The Lion King",
+    "year": 1994,
+    "runtime": 89,
+    "rating": 8.3,
+    "genres": [
+      "Animation",
+      "Family",
+      "Drama"
+    ],
+    "overview": "Young lion prince Simba, eager to one day become king of the Pride Lands, grows up under the watchful eye of his father Mufasa; all the while his villainous uncle Scar conspires to take the throne for himself. Amid betrayal and tragedy, Simba must confront his past and find his rightful place in the Circle of Life.",
+    "poster": "https://image.tmdb.org/t/p/w500/sKCr78MXSLixwmZ8DyJLrpMsd15.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/q00H8EqULYSK74lgevMkhmGGLHn.jpg",
+    "badge": "Top Rated",
+    "trailerKey": "lFzVJEksoDY",
+    "cast": [
+      "Matthew Broderick",
+      "Moira Kelly",
+      "Jeremy Irons",
+      "Nathan Lane",
+      "Ernie Sabella"
+    ]
+  },
+  {
+    "id": "tt0172495",
+    "title": "Gladiator",
+    "year": 2000,
+    "runtime": 155,
+    "rating": 8.2,
+    "genres": [
+      "Action",
+      "Drama",
+      "Adventure"
+    ],
+    "overview": "After the death of Emperor Marcus Aurelius, his devious son takes power and demotes Maximus, one of Rome's most capable generals who Marcus preferred. Eventually, Maximus is forced to become a gladiator and battle to the death against other men for the amusement of paying audiences.",
+    "poster": "https://image.tmdb.org/t/p/w500/wN2xWp1eIwCKOD0BHTcErTBv1Uq.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/jhk6D8pim3yaByu1801kMoxXFaX.jpg",
+    "badge": "Trending",
+    "trailerKey": "P5ieIbInFpg",
+    "cast": [
+      "Russell Crowe",
+      "Joaquin Phoenix",
+      "Connie Nielsen",
+      "Oliver Reed",
+      "Richard Harris"
+    ]
+  },
+  {
+    "id": "tt0053125",
+    "title": "North by Northwest",
+    "year": 1959,
+    "runtime": 137,
+    "rating": 8,
+    "genres": [
+      "Thriller",
+      "Adventure"
+    ],
+    "overview": "Advertising man Roger Thornhill is mistaken for a spy, triggering a deadly cross-country chase.",
+    "poster": "https://image.tmdb.org/t/p/w500/kNOFPQrel9YFCVzI0DF8FnCEpCw.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/OR8oloCZ3klJtB7Y0i8pSqWw5a.jpg",
+    "badge": "Top Rated",
+    "trailerKey": "cPNiwc3ogIo",
+    "cast": [
+      "Cary Grant",
+      "Eva Marie Saint",
+      "James Mason",
+      "Jessie Royce Landis",
+      "Leo G. Carroll"
+    ]
+  },
+  {
+    "id": "tt0047396",
+    "title": "Rear Window",
+    "year": 1954,
+    "runtime": 113,
+    "rating": 8.3,
+    "genres": [
+      "Thriller",
+      "Mystery",
+      "Drama"
+    ],
+    "overview": "A wheelchair-bound photographer spies on his neighbors from his apartment window and becomes convinced one of them has committed murder.",
+    "poster": "https://image.tmdb.org/t/p/w500/ILVF0eJxHMddjxeQhswFtpMtqx.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/zGs5tZOlvc9cprdcU6kDOVNpujf.jpg",
+    "badge": "Top Rated",
+    "trailerKey": "iZOTTxwzyMU",
+    "cast": [
+      "James Stewart",
+      "Grace Kelly",
+      "Wendell Corey",
+      "Thelma Ritter",
+      "Raymond Burr"
+    ]
+  },
+  {
+    "id": "tt0027977",
+    "title": "Modern Times",
+    "year": 1936,
+    "runtime": 87,
+    "rating": 8.3,
+    "genres": [
+      "Comedy",
+      "Drama",
+      "Romance"
+    ],
+    "overview": "A bumbling tramp desires to build a home with a young woman, yet is thwarted time and time again by his lack of experience and habit of being in the wrong place at the wrong time...",
+    "poster": "https://image.tmdb.org/t/p/w500/7uoiKOEjxBBW0AgDGQWrlfGQ90w.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/kSlO1pHpwQfPQdgVPr7dJiJNtJ8.jpg",
+    "badge": "Top Rated",
+    "trailerKey": "NNznUyDmSFc",
+    "cast": [
+      "Charlie Chaplin",
+      "Paulette Goddard",
+      "Henry Bergman",
+      "Tiny Sandford",
+      "Chester Conklin"
+    ]
+  },
+  {
+    "id": "tt0078748",
+    "title": "Alien",
+    "year": 1979,
+    "runtime": 117,
+    "rating": 8.2,
+    "genres": [
+      "Horror",
+      "Science Fiction"
+    ],
+    "overview": "During its return to the earth, commercial spaceship Nostromo intercepts a distress signal from a distant planet. When a three-member team of the crew discovers a chamber containing thousands of eggs on the planet, a creature inside one of the eggs attacks an explorer. The entire crew is unaware of the impending nightmare set to descend upon them when the alien parasite planted inside its unfortunate host is birthed.",
+    "poster": "https://image.tmdb.org/t/p/w500/vfrQk5IPloGg1v9Rzbh2Eg3VGyM.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/AmR3JG1VQVxU8TfAvljUhfSFUOx.jpg",
+    "badge": "Top Rated",
+    "trailerKey": "sVwH0hIvV5k",
+    "cast": [
+      "Tom Skerritt",
+      "Sigourney Weaver",
+      "Veronica Cartwright",
+      "Harry Dean Stanton",
+      "John Hurt"
+    ]
+  },
+  {
+    "id": "tt0033467",
+    "title": "Citizen Kane",
+    "year": 1941,
+    "runtime": 119,
+    "rating": 8,
+    "genres": [
+      "Mystery",
+      "Drama"
+    ],
+    "overview": "Newspaper magnate Charles Foster Kane is taken from his mother as a boy and made the ward of a rich industrialist. As a result, every well-meaning, tyrannical or self-destructive move he makes for the rest of his life appears in some way to be a reaction to that deeply wounding event.",
+    "poster": "https://image.tmdb.org/t/p/w500/sav0jxhqiH0bPr2vZFU0Kjt2nZL.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/ruF3Lmd4A8MHbnEBE6lxPMbsHGL.jpg",
+    "badge": "Top Rated",
+    "trailerKey": "fAcLNMkzfTE",
+    "cast": [
+      "Orson Welles",
+      "Joseph Cotten",
+      "Dorothy Comingore",
+      "Ray Collins",
+      "George Coulouris"
+    ]
+  },
+  {
+    "id": "tt0405094",
+    "title": "The Lives of Others",
+    "year": 2006,
+    "runtime": 137,
+    "rating": 8,
+    "genres": [
+      "Drama",
+      "Thriller"
+    ],
+    "overview": "In 1984 East Berlin, dedicated Stasi officer Gerd Wiesler begins spying on a famous playwright and his actress-lover Christa-Maria. Wiesler becomes unexpectedly sympathetic to the couple, and faces conflicting loyalties when his superior takes a liking to Christa-Maria.",
+    "poster": "https://image.tmdb.org/t/p/w500/cVUDMnskSc01rdbyH0tLATTJUdP.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/g11nKgir3nIhlG2gIDWIvJeR4fz.jpg",
+    "badge": "Top Rated",
+    "trailerKey": "n3_iLOp6IhM",
+    "cast": [
+      "Martina Gedeck",
+      "Ulrich Mühe",
+      "Sebastian Koch",
+      "Ulrich Tukur",
+      "Thomas Thieme"
+    ]
+  },
+  {
+    "id": "tt0482571",
+    "title": "The Prestige",
+    "year": 2006,
+    "runtime": 130,
+    "rating": 8.2,
+    "genres": [
+      "Drama",
+      "Mystery",
+      "Science Fiction"
+    ],
+    "overview": "A mysterious story of two magicians whose intense rivalry leads them on a life-long battle for supremacy -- full of obsession, deceit and jealousy with dangerous and deadly consequences.",
+    "poster": "https://image.tmdb.org/t/p/w500/Ag2B2KHKQPukjH7WutmgnnSNurZ.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/z3br1ub7spqGMkxgjgJSdM4DC21.jpg",
+    "badge": "Top Rated",
+    "trailerKey": "ijXruSzfGEc",
+    "cast": [
+      "Hugh Jackman",
+      "Christian Bale",
+      "Michael Caine",
+      "Piper Perabo",
+      "Rebecca Hall"
+    ]
+  },
+  {
+    "id": "tt0119116",
+    "title": "The Fifth Element",
+    "year": 1997,
+    "runtime": 126,
+    "rating": 7.6,
+    "genres": [
+      "Science Fiction",
+      "Action",
+      "Adventure"
+    ],
+    "overview": "In 2257, a taxi driver is unintentionally given the task of saving a young girl who is part of the key that will ensure the survival of humanity.",
+    "poster": "https://image.tmdb.org/t/p/w500/fPtlCO1yQtnoLHOwKtWz7db6RGU.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/jW21PoKwqs79wk6bfiYezox63mK.jpg",
+    "badge": "Trending",
+    "trailerKey": "5Sg2RkdkSvk",
+    "cast": [
+      "Bruce Willis",
+      "Milla Jovovich",
+      "Gary Oldman",
+      "Ian Holm",
+      "Chris Tucker"
+    ]
+  },
+  {
+    "id": "tt0057012",
+    "title": "Dr. Strangelove or: How I Learned to Stop Worrying and Love the Bomb",
+    "year": 1964,
+    "runtime": 95,
+    "rating": 8.1,
+    "genres": [
+      "Comedy",
+      "War"
+    ],
+    "overview": "After the insane General Jack D. Ripper initiates a nuclear strike on the Soviet Union, a war room full of politicians, generals and a Russian diplomat all frantically try to stop it.",
+    "poster": "https://image.tmdb.org/t/p/w500/6x7MzQ6BOMlRzam1StcmPO9v61g.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/7i0L2ee4Iy0aXV6vR5u1ZmblOrx.jpg",
+    "badge": "Top Rated",
+    "trailerKey": "XjLsIWZdWmc",
+    "cast": [
+      "Peter Sellers",
+      "George C. Scott",
+      "Sterling Hayden",
+      "Keenan Wynn",
+      "Slim Pickens"
+    ]
+  },
+  {
+    "id": "tt0209144",
+    "title": "Memento",
+    "year": 2000,
+    "runtime": 113,
+    "rating": 8.2,
+    "genres": [
+      "Mystery",
+      "Thriller"
+    ],
+    "overview": "Leonard Shelby is tracking down the man who raped and murdered his wife. The difficulty of locating his wife's killer, however, is compounded by the fact that he suffers from a rare, untreatable form of short-term memory loss. Although he can recall details of life before his accident, Leonard cannot remember what happened fifteen minutes ago, where he's going, or why.",
+    "poster": "https://image.tmdb.org/t/p/w500/fKTPH2WvH8nHTXeBYBVhawtRqtR.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/7Wev9JMo6R5XAfz2KDvXb7oPMmy.jpg",
+    "badge": "Top Rated",
+    "trailerKey": "Rq9eM4ZXRgs",
+    "cast": [
+      "Guy Pearce",
+      "Carrie-Anne Moss",
+      "Joe Pantoliano",
+      "Mark Boone Junior",
+      "Russ Fega"
+    ]
+  },
+  {
+    "id": "tt0043014",
+    "title": "Sunset Boulevard",
+    "year": 1950,
+    "runtime": 110,
+    "rating": 8.3,
+    "genres": [
+      "Drama"
+    ],
+    "overview": "A hack screenwriter writes a screenplay for a former silent film star who has faded into Hollywood obscurity.",
+    "poster": "https://image.tmdb.org/t/p/w500/zt8aQ6ksqK6p1AopC5zVTDS9pKT.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/p47ihFj4A7EpBjmPHdTj4ipyq1S.jpg",
+    "badge": "Top Rated",
+    "trailerKey": "ZQWqIA1-kvA",
+    "cast": [
+      "William Holden",
+      "Gloria Swanson",
+      "Erich von Stroheim",
+      "Nancy Olson",
+      "Fred Clark"
+    ]
+  },
+  {
+    "id": "tt0032553",
+    "title": "The Great Dictator",
+    "year": 1940,
+    "runtime": 125,
+    "rating": 8.3,
+    "genres": [
+      "Comedy",
+      "War"
+    ],
+    "overview": "Dictator Adenoid Hynkel tries to expand his empire while a poor Jewish barber tries to avoid persecution from Hynkel's regime.",
+    "poster": "https://image.tmdb.org/t/p/w500/nhMXB8GTdswYMCL9nepDZymJCOr.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/c8Pi8F1FzpNebtgXcSjC9nWCdSW.jpg",
+    "badge": "Top Rated",
+    "trailerKey": "i1C6qZVeFtA",
+    "cast": [
+      "Charlie Chaplin",
+      "Paulette Goddard",
+      "Jack Oakie",
+      "Reginald Gardiner",
+      "Henry Daniell"
+    ]
+  },
+  {
+    "id": "tt0050825",
+    "title": "Paths of Glory",
+    "year": 1957,
+    "runtime": 88,
+    "rating": 8.3,
+    "genres": [
+      "War",
+      "Drama"
+    ],
+    "overview": "A commanding officer defends three scapegoats on trial for a failed offensive that occurred within the French Army in 1916.",
+    "poster": "https://image.tmdb.org/t/p/w500/p7OHwomA8UOhe3EhckF2IetBTh9.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/eTZkq5tI58Ec76AwPf1HOUoKtky.jpg",
+    "badge": "Top Rated",
+    "trailerKey": "FESvZ0HG2p4",
+    "cast": [
+      "Kirk Douglas",
+      "Ralph Meeker",
+      "Adolphe Menjou",
+      "George Macready",
+      "Wayne Morris"
+    ]
+  },
+  {
+    "id": "tt0119217",
+    "title": "Good Will Hunting",
+    "year": 1997,
+    "runtime": 127,
+    "rating": 8.2,
+    "genres": [
+      "Drama"
+    ],
+    "overview": "Will Hunting is a headstrong, working-class genius who is failing the lessons of life. After one too many run-ins with the law, Will's last chance is a psychology professor, who might be the only man who can reach him.",
+    "poster": "https://image.tmdb.org/t/p/w500/z2FnLKpFi1HPO7BEJxdkv6hpJSU.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/xj1Sv1xm4Y0ydBueGuf10Y9qM0O.jpg",
+    "badge": "Top Rated",
+    "trailerKey": "ReIJ1lbL-Q8",
+    "cast": [
+      "Matt Damon",
+      "Robin Williams",
+      "Ben Affleck",
+      "Stellan Skarsgård",
+      "Minnie Driver"
+    ]
+  },
+  {
+    "id": "tt0082971",
+    "title": "Raiders of the Lost Ark",
+    "year": 1981,
+    "runtime": 115,
+    "rating": 7.9,
+    "genres": [
+      "Adventure",
+      "Action"
+    ],
+    "overview": "When Dr. Indiana Jones – the tweed-suited professor who just happens to be a celebrated archaeologist – is hired by the government to locate the legendary Ark of the Covenant, he finds himself up against the entire Nazi regime.",
+    "poster": "https://image.tmdb.org/t/p/w500/ceG9VzoRAVGwivFU403Wc3AHRys.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/zPACwR32amTNvzId9qyapCWXYDJ.jpg",
+    "badge": "Top Rated",
+    "trailerKey": "0xQSIdSRlAk",
+    "cast": [
+      "Harrison Ford",
+      "Karen Allen",
+      "Paul Freeman",
+      "John Rhys-Davies",
+      "Ronald Lacey"
+    ]
+  },
+  {
+    "id": "tt0078788",
+    "title": "Apocalypse Now",
+    "year": 1979,
+    "runtime": 147,
+    "rating": 8.3,
+    "genres": [
+      "Drama",
+      "War"
+    ],
+    "overview": "At the height of the Vietnam war, Captain Benjamin Willard is sent on a dangerous mission that, officially, \"does not exist, nor will it ever exist.\" His goal is to locate - and eliminate - a mysterious Green Beret Colonel named Walter Kurtz, who has been leading his personal army on illegal guerrilla missions into enemy territory.",
+    "poster": "https://image.tmdb.org/t/p/w500/gQB8Y5RCMkv2zwzFHbUJX3kAhvA.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/49fzLedFVKgGgFChLMuulDJBY1c.jpg",
+    "badge": "Top Rated",
+    "trailerKey": "9l-ViOOFH-s",
+    "cast": [
+      "Martin Sheen",
+      "Marlon Brando",
+      "Frederic Forrest",
+      "Albert Hall",
+      "Laurence Fishburne"
+    ]
+  },
+  {
+    "id": "tt0062622",
+    "title": "2001: A Space Odyssey",
+    "year": 1968,
+    "runtime": 149,
+    "rating": 8,
+    "genres": [
+      "Science Fiction",
+      "Mystery",
+      "Adventure"
+    ],
+    "overview": "Humanity finds a mysterious object buried beneath the lunar surface and sets off to find its origins with the help of HAL 9000, the world's most advanced super computer.",
+    "poster": "https://image.tmdb.org/t/p/w500/ve72VxNqjGM69Uky4WTo2bK6rfq.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/w5IDXtifKntw0ajv2co7jFlTQDM.jpg",
+    "badge": "Top Rated",
+    "trailerKey": "kR2r-A9H3Kg",
+    "cast": [
+      "Keir Dullea",
+      "Gary Lockwood",
+      "William Sylvester",
+      "Douglas Rain",
+      "Daniel Richter"
+    ]
+  },
+  {
+    "id": "tt7286456",
+    "title": "Joker",
+    "year": 2019,
+    "runtime": 122,
+    "rating": 8.1,
+    "genres": [
+      "Crime",
+      "Thriller",
+      "Drama"
+    ],
+    "overview": "During the 1980s, a failed stand-up comedian is driven insane and turns to a life of crime and chaos in Gotham City while becoming an infamous psychopathic crime figure.",
+    "poster": "https://image.tmdb.org/t/p/w500/udDclJoHjfjb8Ekgsd4FDteOkCU.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/rlay2M5QYvi6igbGcFjq8jxeusY.jpg",
+    "badge": "Trending",
+    "trailerKey": "-RFFRxcoKfA",
+    "cast": [
+      "Joaquin Phoenix",
+      "Robert De Niro",
+      "Zazie Beetz",
+      "Frances Conroy",
+      "Brett Cullen"
+    ]
+  },
+  {
+    "id": "tt0031381",
+    "title": "Gone with the Wind",
+    "year": 1939,
+    "runtime": 233,
+    "rating": 7.9,
+    "genres": [
+      "Drama",
+      "War",
+      "Romance"
+    ],
+    "overview": "The spoiled daughter of a Georgia plantation owner conducts a tumultuous romance with a cynical profiteer during the American Civil War and Reconstruction Era.",
+    "poster": "https://image.tmdb.org/t/p/w500/lNz2Ow0wGCAvzckW7EOjE03KcYv.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/4FHcxMtVruMr7ltU2cItWssLjTP.jpg",
+    "badge": "Top Rated",
+    "trailerKey": "h2oX0zQA67U",
+    "cast": [
+      "Vivien Leigh",
+      "Clark Gable",
+      "Olivia de Havilland",
+      "Leslie Howard",
+      "Hattie McDaniel"
+    ]
+  },
+  {
+    "id": "tt0097576",
+    "title": "Indiana Jones and the Last Crusade",
+    "year": 1989,
+    "runtime": 127,
+    "rating": 7.9,
+    "genres": [
+      "Adventure",
+      "Action"
+    ],
+    "overview": "In 1938, an art collector appeals to eminent archaeologist Dr. Indiana Jones to embark on a search for the Holy Grail. Indy learns that a medieval historian has vanished while searching for it, and the missing man is his own father, Dr. Henry Jones Sr.. He sets out to rescue his father by following clues in the old man's notebook, which his father had mailed to him before he went missing. Indy arrives in Venice, where he enlists the help of a beautiful academic, Dr. Elsa Schneider, along with Marcus Brody and Sallah. Together they must stop the Nazis from recovering the power of eternal life and taking over the world!",
+    "poster": "https://image.tmdb.org/t/p/w500/sizg1AU8f8JDZX4QIgE4pjUMBvx.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/12fvZHskx57kQfNEUXJ3v0flWYQ.jpg",
+    "badge": "Top Rated",
+    "trailerKey": "DKg36LBVgfg",
+    "cast": [
+      "Harrison Ford",
+      "Sean Connery",
+      "Denholm Elliott",
+      "Alison Doody",
+      "John Rhys-Davies"
+    ]
+  },
+  {
+    "id": "tt0021749",
+    "title": "City Lights",
+    "year": 1931,
+    "runtime": 87,
+    "rating": 8.2,
+    "genres": [
+      "Comedy",
+      "Drama",
+      "Romance"
+    ],
+    "overview": "A tramp falls in love with a beautiful blind flower girl. His on-and-off friendship with a wealthy man allows him to be the girl's benefactor and suitor.",
+    "poster": "https://image.tmdb.org/t/p/w500/ugmakEL5y294I5bXgiBqApuZpwc.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/Ma7mQsldFCaQpsZbm8zolgLfmV.jpg",
+    "badge": "Top Rated",
+    "trailerKey": "7vl7F8S4cpQ",
+    "cast": [
+      "Charlie Chaplin",
+      "Virginia Cherrill",
+      "Florence Lee",
+      "Harry Myers",
+      "Al Ernest Garcia"
+    ]
+  },
+  {
+    "id": "tt1375666",
+    "title": "Inception",
+    "year": 2010,
+    "runtime": 148,
+    "rating": 8.4,
+    "genres": [
+      "Action",
+      "Science Fiction",
+      "Adventure"
+    ],
+    "overview": "Cobb, a skilled thief who commits corporate espionage by infiltrating the subconscious of his targets is offered a chance to regain his old life as payment for a task considered to be impossible: \"inception\", the implantation of another person's idea into a target's subconscious.",
+    "poster": "https://image.tmdb.org/t/p/w500/xlaY2zyzMfkhk0HSC5VUwzoZPU1.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/8ZTVqvKDQ8emSGUEMjsS4yHAwrp.jpg",
+    "badge": "Trending",
+    "trailerKey": "JE9z-gy4De4",
+    "cast": [
+      "Leonardo DiCaprio",
+      "Joseph Gordon-Levitt",
+      "Ken Watanabe",
+      "Tom Hardy",
+      "Elliot Page"
+    ]
+  },
+  {
+    "id": "tt0110413",
+    "title": "Léon: The Professional",
+    "year": 1994,
+    "runtime": 111,
+    "rating": 8.3,
+    "genres": [
+      "Crime",
+      "Drama",
+      "Action"
+    ],
+    "overview": "Léon, the top hit man in New York, has earned a rep as an effective \"cleaner\". But when his next-door neighbors are wiped out by a loose-cannon DEA agent, he becomes the unwilling custodian of 12-year-old Mathilda. Before long, Mathilda's thoughts turn to revenge, and she considers following in Léon's footsteps.",
+    "poster": "https://image.tmdb.org/t/p/w500/bxB2q91nKYp8JNzqE7t7TWBVupB.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/fj0hwDJEOOHllRim2BMt5L7tbjf.jpg",
+    "badge": "Top Rated",
+    "trailerKey": "DD-6bmOY__g",
+    "cast": [
+      "Jean Reno",
+      "Natalie Portman",
+      "Gary Oldman",
+      "Danny Aiello",
+      "Peter Appel"
+    ]
+  },
+  {
+    "id": "tt0032138",
+    "title": "The Wizard of Oz",
+    "year": 1939,
+    "runtime": 102,
+    "rating": 7.6,
+    "genres": [
+      "Adventure",
+      "Fantasy",
+      "Family"
+    ],
+    "overview": "Young Dorothy finds herself in a magical world where she makes friends with a lion, a scarecrow and a tin man as they make their way along the yellow brick road to talk with the Wizard and ask for the things they miss most in their lives. The Wicked Witch of the West is the only thing that could stop them.",
+    "poster": "https://image.tmdb.org/t/p/w500/uCC3j4pV9eOZwzDUWp2ilbcTf1f.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/g1OvTd1eF346vmx8qsJnjaiooZ6.jpg",
+    "badge": "Top Rated",
+    "trailerKey": "b_A2twyZevo",
+    "cast": [
+      "Judy Garland",
+      "Ray Bolger",
+      "Jack Haley",
+      "Bert Lahr",
+      "Frank Morgan"
+    ]
+  },
+  {
+    "id": "tt0061512",
+    "title": "Cool Hand Luke",
+    "year": 1967,
+    "runtime": 127,
+    "rating": 7.7,
+    "genres": [
+      "Drama",
+      "Crime"
+    ],
+    "overview": "When petty criminal Luke Jackson is sentenced to two years in a Florida prison farm, he doesn't play by the rules of either the sadistic warden or the yard's resident heavy, Dragline, who ends up admiring the new guy's unbreakable will. Luke's bravado, even in the face of repeated stints in the prison's dreaded solitary confinement cell, \"the box,\" make him a rebel hero to his fellow convicts and a thorn in the side of the prison officers.",
+    "poster": "https://image.tmdb.org/t/p/w500/4ykzTiHKLamh3eZJ8orVICtU2Jp.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/9TDi0FPOSAePfVLZXAUgFZhiMLf.jpg",
+    "badge": "Top Rated",
+    "trailerKey": "cxKUupk0kbY",
+    "cast": [
+      "Paul Newman",
+      "George Kennedy",
+      "Luke Askew",
+      "Morgan Woodward",
+      "Harry Dean Stanton"
+    ]
+  },
+  {
+    "id": "tt0088247",
+    "title": "The Terminator",
+    "year": 1984,
+    "runtime": 108,
+    "rating": 7.7,
+    "genres": [
+      "Action",
+      "Thriller",
+      "Science Fiction"
+    ],
+    "overview": "In the post-apocalyptic future, reigning tyrannical supercomputers teleport a cyborg assassin known as the \"Terminator\" back to 1984 to kill Sarah Connor, whose unborn son is destined to lead insurgents against 21st century mechanical hegemony. Meanwhile, the human-resistance movement dispatches a lone warrior to safeguard Sarah. Can he stop the virtually indestructible killing machine?",
+    "poster": "https://image.tmdb.org/t/p/w500/qvktm0BHcnmDpul4Hz01GIazWPr.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/ffdqHMWkh1h9MABwIfbfRJhgFW6.jpg",
+    "badge": "Trending",
+    "trailerKey": "nGrW-OR2uDk",
+    "cast": [
+      "Arnold Schwarzenegger",
+      "Michael Biehn",
+      "Linda Hamilton",
+      "Paul Winfield",
+      "Lance Henriksen"
+    ]
+  },
+  {
+    "id": "tt0090605",
+    "title": "Aliens",
+    "year": 1986,
+    "runtime": 137,
+    "rating": 8,
+    "genres": [
+      "Action",
+      "Thriller",
+      "Science Fiction"
+    ],
+    "overview": "Ripley, the sole survivor of the Nostromo's deadly encounter with the monstrous Alien, returns to Earth after drifting through space in hypersleep for 57 years. Although her story is initially met with skepticism, she agrees to accompany a team of Colonial Marines back to LV-426.",
+    "poster": "https://image.tmdb.org/t/p/w500/r1x5JGpyqZU8PYhbs4UcrO1Xb6x.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/4kix6fAblJIH6eMs0Ku2loyZJXK.jpg",
+    "badge": "Top Rated",
+    "trailerKey": "8OxirbuHsBA",
+    "cast": [
+      "Sigourney Weaver",
+      "Carrie Henn",
+      "Michael Biehn",
+      "Paul Reiser",
+      "Lance Henriksen"
+    ]
+  },
+  {
+    "id": "tt0103064",
+    "title": "Terminator 2: Judgment Day",
+    "year": 1991,
+    "runtime": 137,
+    "rating": 8.2,
+    "genres": [
+      "Action",
+      "Thriller",
+      "Science Fiction"
+    ],
+    "overview": "Ten years after the events of the original, a reprogrammed T-800 is sent back in time to protect young John Connor from the shape-shifting T-1000. Together with his mother Sarah, he fights to stop Skynet from triggering a nuclear apocalypse.",
+    "poster": "https://image.tmdb.org/t/p/w500/jFTVD4XoWQTcg7wdyJKa8PEds5q.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/izkMjmhauFx9DjoBQqM5sM5WAwE.jpg",
+    "badge": "Top Rated",
+    "trailerKey": "2aCC9F8cGCc",
+    "cast": [
+      "Arnold Schwarzenegger",
+      "Linda Hamilton",
+      "Edward Furlong",
+      "Robert Patrick",
+      "Earl Boen"
+    ]
+  },
+  {
+    "id": "tt0075148",
+    "title": "Rocky",
+    "year": 1976,
+    "runtime": 120,
+    "rating": 7.8,
+    "genres": [
+      "Drama"
+    ],
+    "overview": "Rocky Balboa is a Philadelphia club fighter who seems to be going nowhere. But when a stroke of fate puts him in the ring with a world heavyweight champion, Rocky knows that it's his one shot at the big time — a once-in-a-lifetime opportunity to go the distance and come out a winner!",
+    "poster": "https://image.tmdb.org/t/p/w500/aYtBYWqCdUqcnoodWJdcTG3pFev.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/xUZ2G8MRGEljqgqLxMJItK4iHfY.jpg",
+    "badge": "Top Rated",
+    "trailerKey": "-Hk-LYcavrw",
+    "cast": [
+      "Sylvester Stallone",
+      "Talia Shire",
+      "Burt Young",
+      "Carl Weathers",
+      "Burgess Meredith"
+    ]
+  },
+  {
+    "id": "tt0093773",
+    "title": "Predator",
+    "year": 1987,
+    "runtime": 107,
+    "rating": 7.6,
+    "genres": [
+      "Science Fiction",
+      "Action",
+      "Adventure",
+      "Thriller"
+    ],
+    "overview": "A team of elite commandos on a secret mission in a Central American jungle come to find themselves hunted by an extraterrestrial warrior.",
+    "poster": "https://image.tmdb.org/t/p/w500/aN3cdjIK70KGmD84et8MMblU87Q.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/YL3GPOiDcNraIJOVDCZsoOBoDy.jpg",
+    "badge": "Trending",
+    "trailerKey": "SFoQL6gqhFM",
+    "cast": [
+      "Arnold Schwarzenegger",
+      "Carl Weathers",
+      "Kevin Peter Hall",
+      "Elpidia Carrillo",
+      "Bill Duke"
+    ]
+  },
+  {
+    "id": "tt0114709",
+    "title": "Toy Story",
+    "year": 1995,
+    "runtime": 81,
+    "rating": 8,
+    "genres": [
+      "Family",
+      "Comedy",
+      "Animation",
+      "Adventure"
+    ],
+    "overview": "Led by Woody, Andy's toys live happily in his room until Andy's birthday brings Buzz Lightyear onto the scene. Afraid of losing his place in Andy's heart, Woody plots against Buzz. But when circumstances separate Buzz and Woody from their owner, the duo eventually learns to put aside their differences.",
+    "poster": "https://image.tmdb.org/t/p/w500/uXDfjJbdP4ijW5hWSBrPrlKpxab.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/3Rfvhy1Nl6sSGJwyjb0QiZzZYlB.jpg",
+    "badge": "Top Rated",
+    "trailerKey": "CxwTLktovTU",
+    "cast": [
+      "Tom Hanks",
+      "Tim Allen",
+      "Don Rickles",
+      "Jim Varney",
+      "Wallace Shawn"
+    ]
+  },
+  {
+    "id": "tt0120363",
+    "title": "Toy Story 2",
+    "year": 1999,
+    "runtime": 92,
+    "rating": 7.6,
+    "genres": [
+      "Animation",
+      "Comedy",
+      "Family"
+    ],
+    "overview": "Andy heads off to Cowboy Camp, leaving his toys to their own devices. Things shift into high gear when an obsessive toy collector named Al McWhiggen, owner of Al's Toy Barn kidnaps Woody. Andy's toys mount a daring rescue mission, Buzz Lightyear meets his match and Woody has to decide where he and his heart truly belong.",
+    "poster": "https://image.tmdb.org/t/p/w500/4rbcp3ng8n1MKHjpeqW0L7Fnpzz.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/7iUDfakacY1HpajP1DtHrCuDB95.jpg",
+    "badge": "Top Rated",
+    "trailerKey": "xNWSGRD5CzU",
+    "cast": [
+      "Tom Hanks",
+      "Tim Allen",
+      "Joan Cusack",
+      "Kelsey Grammer",
+      "Don Rickles"
+    ]
+  },
+  {
+    "id": "tt0435761",
+    "title": "Toy Story 3",
+    "year": 2010,
+    "runtime": 102,
+    "rating": 7.8,
+    "genres": [
+      "Animation",
+      "Family",
+      "Comedy"
+    ],
+    "overview": "Woody, Buzz, and the rest of Andy's toys haven't been played with in years. With Andy about to go to college, the gang find themselves accidentally left at a nefarious day care center. The toys must band together to escape and return home to Andy.",
+    "poster": "https://image.tmdb.org/t/p/w500/AbbXspMOwdvwWZgVN0nabZq03Ec.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/uAfhsySkr1UzQg1zdg3dZQRz9Fd.jpg",
+    "badge": "Top Rated",
+    "trailerKey": "6c3K7LhA9Yc",
+    "cast": [
+      "Tom Hanks",
+      "Tim Allen",
+      "Joan Cusack",
+      "Don Rickles",
+      "Wallace Shawn"
+    ]
+  },
+  {
+    "id": "tt0076759",
+    "title": "Star Wars",
+    "year": 1977,
+    "runtime": 121,
+    "rating": 8.2,
+    "genres": [
+      "Adventure",
+      "Action",
+      "Science Fiction"
+    ],
+    "overview": "Princess Leia is captured and held hostage by the evil Imperial forces in their effort to take over the galactic Empire. Venturesome Luke Skywalker and dashing captain Han Solo team together with the loveable robot duo R2-D2 and C-3PO to rescue the beautiful princess and restore peace and justice in the Empire.",
+    "poster": "https://image.tmdb.org/t/p/w500/6FfCtAuVAW8XJjZ7eWeLibRLWTw.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/yUiXA68FfQeA8cRBhd0Ao0jIRZt.jpg",
+    "badge": "Top Rated",
+    "trailerKey": "i-vsILeJ8_8",
+    "cast": [
+      "Mark Hamill",
+      "Harrison Ford",
+      "Carrie Fisher",
+      "Peter Cushing",
+      "Alec Guinness"
+    ]
+  },
+  {
+    "id": "tt0086190",
+    "title": "Return of the Jedi",
+    "year": 1983,
+    "runtime": 132,
+    "rating": 7.9,
+    "genres": [
+      "Adventure",
+      "Action",
+      "Science Fiction"
+    ],
+    "overview": "Luke Skywalker leads a mission to rescue his friend Han Solo from the clutches of Jabba the Hutt, the Emperor prepares to crush the Rebellion with a more powerful Death Star, and the Rebel fleet mounts a massive attack on the space station. Luke Skywalker confronts Darth Vader in a final climactic duel before the evil Emperor.",
+    "poster": "https://image.tmdb.org/t/p/w500/jQYlydvHm3kUix1f8prMucrplhm.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/ziECpBRIyclmBNaFSWlvCfsKbMD.jpg",
+    "badge": "Top Rated",
+    "trailerKey": "MAW1E3JIQZE",
+    "cast": [
+      "Mark Hamill",
+      "Harrison Ford",
+      "Carrie Fisher",
+      "Billy Dee Williams",
+      "Anthony Daniels"
+    ]
+  },
+  {
+    "id": "tt0081505",
+    "title": "The Shining",
+    "year": 1980,
+    "runtime": 144,
+    "rating": 8.2,
+    "genres": [
+      "Horror",
+      "Thriller"
+    ],
+    "overview": "Jack Torrance accepts a caretaker job at the Overlook Hotel, where he, along with his wife Wendy and their son Danny, must live isolated from the rest of the world for the winter. But they aren't prepared for the madness that lurks within.",
+    "poster": "https://image.tmdb.org/t/p/w500/uAR0AWqhQL1hQa69UDEbb2rE5Wx.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/mmd1HnuvAzFc4iuVJcnBrhDNEKr.jpg",
+    "badge": "Trending",
+    "trailerKey": "jAE7dNurHR4",
+    "cast": [
+      "Jack Nicholson",
+      "Shelley Duvall",
+      "Danny Lloyd",
+      "Scatman Crothers",
+      "Barry Nelson"
+    ]
+  },
+  {
+    "id": "tt0113277",
+    "title": "Heat",
+    "year": 1995,
+    "runtime": 170,
+    "rating": 7.9,
+    "genres": [
+      "Crime",
+      "Drama",
+      "Action"
+    ],
+    "overview": "Obsessive master thief Neil McCauley leads a top-notch crew on various daring heists throughout Los Angeles while determined detective Vincent Hanna pursues him without rest. Each man recognizes and respects the ability and the dedication of the other even though they are aware their cat-and-mouse game may end in violence.",
+    "poster": "https://image.tmdb.org/t/p/w500/e09dLw1Ljtccd2P4NsuUvVtS5du.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/xKsnZDERG1dk95wuZ5q9iks3OL3.jpg",
+    "badge": "Top Rated",
+    "trailerKey": "14oNcFxiVaQ",
+    "cast": [
+      "Al Pacino",
+      "Robert De Niro",
+      "Val Kilmer",
+      "Jon Voight",
+      "Tom Sizemore"
+    ]
+  },
+  {
+    "id": "tt0107290",
+    "title": "Jurassic Park",
+    "year": 1993,
+    "runtime": 127,
+    "rating": 8,
+    "genres": [
+      "Adventure",
+      "Science Fiction"
+    ],
+    "overview": "A wealthy entrepreneur secretly creates a theme park featuring living dinosaurs drawn from prehistoric DNA. Before opening day, he invites a team of experts and his two eager grandchildren to experience the park and help calm anxious investors. However, the park is anything but amusing as the security systems go off-line and the dinosaurs escape.",
+    "poster": "https://image.tmdb.org/t/p/w500/fjTU1Bgh3KJu4aatZil3sofR2zC.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/o7LzVmlOSYc3EspyVMC9bsTTARc.jpg",
+    "badge": "Trending",
+    "trailerKey": "Rz_FvTXa_qY",
+    "cast": [
+      "Sam Neill",
+      "Laura Dern",
+      "Jeff Goldblum",
+      "Richard Attenborough",
+      "Bob Peck"
+    ]
+  },
+  {
+    "id": "tt0077651",
+    "title": "Halloween",
+    "year": 1978,
+    "runtime": 91,
+    "rating": 7.6,
+    "genres": [
+      "Horror",
+      "Thriller"
+    ],
+    "overview": "Fifteen years after murdering his sister on Halloween Night 1963, Michael Myers escapes from a mental hospital and returns to the small town of Haddonfield, Illinois to kill again.",
+    "poster": "https://image.tmdb.org/t/p/w500/wijlZ3HaYMvlDTPqJoTCWKFkCPU.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/sHI9xlFRWCJ38AIIfOqnGjuEvXz.jpg",
+    "badge": "Top Rated",
+    "trailerKey": "NT0loXUv-ks",
+    "cast": [
+      "Donald Pleasence",
+      "Jamie Lee Curtis",
+      "Nancy Kyes",
+      "P. J. Soles",
+      "Charles Cyphers"
+    ]
+  },
+  {
+    "id": "tt0112384",
+    "title": "Apollo 13",
+    "year": 1995,
+    "runtime": 140,
+    "rating": 7.5,
+    "genres": [
+      "Drama",
+      "History"
+    ],
+    "overview": "The true story of technical troubles that scuttle the Apollo 13 lunar mission in 1970, risking the lives of astronaut Jim Lovell and his crew, with the failed journey turning into a thrilling saga of heroism. Drifting more than 200,000 miles from Earth, the astronauts work furiously with the ground crew to avert tragedy.",
+    "poster": "https://image.tmdb.org/t/p/w500/tVeKscCm2fY1xDXZk8PgnZ87h9S.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/n0FDJI9c0uWiZwm8wgXVjaMBn96.jpg",
+    "badge": "Top Rated",
+    "trailerKey": "B1KJ9XeZuxA",
+    "cast": [
+      "Tom Hanks",
+      "Bill Paxton",
+      "Kevin Bacon",
+      "Gary Sinise",
+      "Ed Harris"
+    ]
+  },
+  {
+    "id": "tt0086879",
+    "title": "Amadeus",
+    "year": 1984,
+    "runtime": 160,
+    "rating": 8,
+    "genres": [
+      "Drama",
+      "History",
+      "Music"
+    ],
+    "overview": "Disciplined Italian composer Antonio Salieri becomes consumed by jealousy and resentment towards the hedonistic and remarkably talented young Salzburger composer Wolfgang Amadeus Mozart.",
+    "poster": "https://image.tmdb.org/t/p/w500/gQRfiyfGvr1az0quaYyMram3Aqt.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/rnQyWw68dPHPRtvSWMtLSueXf05.jpg",
+    "badge": "Top Rated",
+    "trailerKey": "pNnugovJdzM",
+    "cast": [
+      "F. Murray Abraham",
+      "Tom Hulce",
+      "Elizabeth Berridge",
+      "Simon Callow",
+      "Roy Dotrice"
+    ]
+  },
+  {
+    "id": "tt0093058",
+    "title": "Full Metal Jacket",
+    "year": 1987,
+    "runtime": 117,
+    "rating": 8.1,
+    "genres": [
+      "Drama",
+      "War"
+    ],
+    "overview": "A pragmatic U.S. Marine observes the dehumanizing effects the U.S.-Vietnam War has on his fellow recruits from their brutal boot camp training to the bloody street fighting in Hue.",
+    "poster": "https://image.tmdb.org/t/p/w500/kMKyx1k8hWWscYFnPbnxxN4Eqo4.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/3k2TRmqMjgt7tcwkYwZQdctnty3.jpg",
+    "badge": "Trending",
+    "trailerKey": "n2i917l5RFc",
+    "cast": [
+      "Matthew Modine",
+      "Adam Baldwin",
+      "Vincent D'Onofrio",
+      "R. Lee Ermey",
+      "Dorian Harewood"
+    ]
+  },
+  {
+    "id": "tt0117951",
+    "title": "Trainspotting",
+    "year": 1996,
+    "runtime": 94,
+    "rating": 8,
+    "genres": [
+      "Drama",
+      "Crime"
+    ],
+    "overview": "Heroin addict Mark Renton stumbles through bad ideas and sobriety attempts with his unreliable friends --Sick Boy, Begbie, Spud and Tommy. He also has an underage girlfriend, Diane, along for the ride. After cleaning up and moving from Edinburgh to London, Mark finds he can't escape the life he left behind as Begbie and Sick Boy come knocking.",
+    "poster": "https://image.tmdb.org/t/p/w500/1jUC02qsqS2NxBMFarbIhcQtazV.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/dkfBKDUIWP1peEszdqK10MkMZCP.jpg",
+    "badge": "Top Rated",
+    "trailerKey": "bKrbNruyFVE",
+    "cast": [
+      "Ewan McGregor",
+      "Ewen Bremner",
+      "Jonny Lee Miller",
+      "Kevin McKidd",
+      "Robert Carlyle"
+    ]
+  },
+  {
+    "id": "tt0120663",
+    "title": "Eyes Wide Shut",
+    "year": 1999,
+    "runtime": 159,
+    "rating": 7.5,
+    "genres": [
+      "Drama",
+      "Thriller",
+      "Mystery"
+    ],
+    "overview": "After Dr. Bill Harford's wife, Alice, admits to having sexual fantasies about a man she met, Bill becomes obsessed with having a sexual encounter. He discovers an underground sexual group and attends one of their meetings -- and quickly discovers that he is in over his head.",
+    "poster": "https://image.tmdb.org/t/p/w500/knEIz1eNGl5MQDbrEAVWA7iRqF9.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/aC6wW62V6b0csr5iUnbOjYAqfhg.jpg",
+    "badge": "Top Rated",
+    "trailerKey": "qku0sbMkFZo",
+    "cast": [
+      "Tom Cruise",
+      "Nicole Kidman",
+      "Sydney Pollack",
+      "Marie Richardson",
+      "Rade Šerbedžija"
+    ]
+  },
+  {
+    "id": "tt0112573",
+    "title": "Braveheart",
+    "year": 1995,
+    "runtime": 178,
+    "rating": 7.9,
+    "genres": [
+      "Action",
+      "Drama",
+      "History",
+      "War"
+    ],
+    "overview": "Enraged at the slaughter of Murron, his new bride and childhood love, Scottish warrior William Wallace slays a platoon of the local English lord's soldiers. This leads the village to revolt and, eventually, the entire country to rise up against English rule.",
+    "poster": "https://image.tmdb.org/t/p/w500/or1gBugydmjToAEq7OZY0owwFk.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/1m1c5gIWWkb1FEC9lzsoXHhhs7b.jpg",
+    "badge": "Top Rated",
+    "trailerKey": "nMft5QDOHek",
+    "cast": [
+      "Mel Gibson",
+      "Catherine McCormack",
+      "Sophie Marceau",
+      "Patrick McGoohan",
+      "Angus Macfadyen"
+    ]
+  },
+  {
+    "id": "tt0112641",
+    "title": "Casino",
+    "year": 1995,
+    "runtime": 179,
+    "rating": 8,
+    "genres": [
+      "Crime",
+      "Drama"
+    ],
+    "overview": "In Las Vegas, two best friends--a casino executive and a Mafia enforcer--compete for a gambling empire and a fast-living, fast-loving socialite.",
+    "poster": "https://image.tmdb.org/t/p/w500/gziIkUSnYuj9ChCi8qOu2ZunpSC.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/iZGiMD0p1M2AOmzKknFo5bkuz94.jpg",
+    "badge": "Top Rated",
+    "trailerKey": "zFUKn_75m1o",
+    "cast": [
+      "Robert De Niro",
+      "Sharon Stone",
+      "Joe Pesci",
+      "James Woods",
+      "Don Rickles"
+    ]
+  },
+  {
+    "id": "tt0364569",
+    "title": "Oldboy",
+    "year": 2003,
+    "runtime": 120,
+    "rating": 8.2,
+    "genres": [
+      "Thriller",
+      "Mystery"
+    ],
+    "overview": "With no clue how he came to be imprisoned, drugged and tortured for 15 years, a desperate man seeks revenge on his captors.",
+    "poster": "https://image.tmdb.org/t/p/w500/pWDtjs568ZfOTMbURQBYuT4Qxka.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/sdwjQEM869JFwMytTmvr6ggvaUl.jpg",
+    "badge": "Top Rated",
+    "trailerKey": "tAaBkFChaRg",
+    "cast": [
+      "Choi Min-sik",
+      "Yoo Ji-tae",
+      "Kang Hye-jung",
+      "Kim Byeong-ok",
+      "Ji Dae-han"
+    ]
+  },
+  {
+    "id": "tt0169547",
+    "title": "American Beauty",
+    "year": 1999,
+    "runtime": 122,
+    "rating": 8,
+    "genres": [
+      "Drama"
+    ],
+    "overview": "Lester Burnham, a depressed suburban father in a mid-life crisis, decides to turn his hectic life around after developing an infatuation with his daughter's attractive friend.",
+    "poster": "https://image.tmdb.org/t/p/w500/wby9315QzVKdW9BonAefg8jGTTb.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/2ndw55F40IkALzWyjCCza3M6nqM.jpg",
+    "badge": "Top Rated",
+    "trailerKey": "XCxzXblZyfQ",
+    "cast": [
+      "Kevin Spacey",
+      "Annette Bening",
+      "Thora Birch",
+      "Wes Bentley",
+      "Mena Suvari"
+    ]
+  },
+  {
+    "id": "tt0180093",
+    "title": "Requiem for a Dream",
+    "year": 2000,
+    "runtime": 102,
+    "rating": 8,
+    "genres": [
+      "Crime",
+      "Drama"
+    ],
+    "overview": "The drug-induced utopias of four Coney Island residents are shattered when their addictions run deep.",
+    "poster": "https://image.tmdb.org/t/p/w500/9BTwsLaMVHOGFlmsSlx5QYCaXb.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/fAGYRJCujRBMw7TCuTp893eSG8e.jpg",
+    "badge": "Trending",
+    "trailerKey": "NEKjZSTo0Uk",
+    "cast": [
+      "Ellen Burstyn",
+      "Jared Leto",
+      "Jennifer Connelly",
+      "Marlon Wayans",
+      "Christopher McDonald"
+    ]
+  },
+  {
+    "id": "tt0246578",
+    "title": "Donnie Darko",
+    "year": 2001,
+    "runtime": 114,
+    "rating": 7.8,
+    "genres": [
+      "Fantasy",
+      "Drama",
+      "Mystery"
+    ],
+    "overview": "After narrowly escaping a bizarre accident, a troubled teenager is plagued by visions of a large bunny rabbit that manipulates him to commit a series of crimes.",
+    "poster": "https://image.tmdb.org/t/p/w500/j2AtZFsflxiluaNtajMTI0Avm8C.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/msCHK5Kh1YbdZ0zPJ2nzPUhhSN9.jpg",
+    "badge": "Top Rated",
+    "trailerKey": "71RaE7JYTUU",
+    "cast": [
+      "Jake Gyllenhaal",
+      "Jena Malone",
+      "James Duval",
+      "Drew Barrymore",
+      "Beth Grant"
+    ]
+  },
+  {
+    "id": "tt0338013",
+    "title": "Eternal Sunshine of the Spotless Mind",
+    "year": 2004,
+    "runtime": 108,
+    "rating": 8.1,
+    "genres": [
+      "Science Fiction",
+      "Drama",
+      "Romance"
+    ],
+    "overview": "Joel Barish, heartbroken that his girlfriend underwent a procedure to erase him from her memory, decides to do the same. However, as he watches his memories of her fade away, he realises that he still loves her, and may be too late to correct his mistake.",
+    "poster": "https://image.tmdb.org/t/p/w500/5MwkWH9tYHv3mV9OdYTMR5qreIz.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/W1ffLQGHoxfAOq0ZYdPtJlvAdb.jpg",
+    "badge": "Top Rated",
+    "trailerKey": "c2e-bj6qy8Y",
+    "cast": [
+      "Jim Carrey",
+      "Kate Winslet",
+      "Kirsten Dunst",
+      "Mark Ruffalo",
+      "Elijah Wood"
+    ]
+  },
+  {
+    "id": "tt0361748",
+    "title": "Inglourious Basterds",
+    "year": 2009,
+    "runtime": 153,
+    "rating": 8.2,
+    "genres": [
+      "Drama",
+      "Thriller",
+      "War"
+    ],
+    "overview": "In Nazi-occupied France during World War II, a group of Jewish-American soldiers known as \"The Basterds\" are chosen specifically to spread fear throughout the Third Reich by scalping and brutally killing Nazis. The Basterds, lead by Lt. Aldo Raine soon cross paths with a French-Jewish teenage girl who runs a movie theater in Paris which is targeted by the soldiers.",
+    "poster": "https://image.tmdb.org/t/p/w500/3Gb6G2amMuKZmmCpRqM4N67s8eE.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/hwNtEmmugU5Yd7hpfprNWI0DGIn.jpg",
+    "badge": "Trending",
+    "trailerKey": "uSEDz-my7XQ",
+    "cast": [
+      "Brad Pitt",
+      "Mélanie Laurent",
+      "Christoph Waltz",
+      "Eli Roth",
+      "Michael Fassbender"
+    ]
+  },
+  {
+    "id": "tt0407887",
+    "title": "The Departed",
+    "year": 2006,
+    "runtime": 151,
+    "rating": 8.2,
+    "genres": [
+      "Drama",
+      "Thriller",
+      "Crime"
+    ],
+    "overview": "To take down South Boston's Irish Mafia, the police send in one of their own to infiltrate the underworld, not realizing the syndicate has done likewise. While an undercover cop curries favor with the mob kingpin, a career criminal rises through the police ranks. But both sides soon discover there's a mole among them.",
+    "poster": "https://image.tmdb.org/t/p/w500/nT97ifVT2J1yMQmeq20Qblg61T.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/6WRrGYalXXveItfpnipYdayFkQB.jpg",
+    "badge": "Top Rated",
+    "trailerKey": "r-MiSNsCdQ4",
+    "cast": [
+      "Leonardo DiCaprio",
+      "Matt Damon",
+      "Jack Nicholson",
+      "Mark Wahlberg",
+      "Martin Sheen"
+    ]
+  },
+  {
+    "id": "tt0120382",
+    "title": "The Truman Show",
+    "year": 1998,
+    "runtime": 103,
+    "rating": 8.2,
+    "genres": [
+      "Comedy",
+      "Drama"
+    ],
+    "overview": "In a picture-perfect seaside town, an insurance salesman begins to realize that his entire existence may be staged and observed by a vast unseen audience as part of a long-running real-time reality TV show.",
+    "poster": "https://image.tmdb.org/t/p/w500/vuza0WqY239yBXOadKlGwJsZJFE.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/aCHn2TXYJfzPXQKA6r9mKPbMlUB.jpg",
+    "badge": "Trending",
+    "trailerKey": "N1VlDVRiFrk",
+    "cast": [
+      "Jim Carrey",
+      "Laura Linney",
+      "Noah Emmerich",
+      "Natascha McElhone",
+      "Holland Taylor"
+    ]
+  },
+  {
+    "id": "tt0117381",
+    "title": "Primal Fear",
+    "year": 1996,
+    "runtime": 130,
+    "rating": 7.7,
+    "genres": [
+      "Crime",
+      "Drama",
+      "Thriller"
+    ],
+    "overview": "Defense attorney Martin Vail takes on jobs for money and prestige rather than any sense of the greater good. His latest case involves an altar boy, accused of brutally murdering the archbishop of Chicago. Vail finds himself up against his ex-pupil and ex-lover, but as the case progresses and the Church's dark secrets are revealed, Vail finds that what appeared a simple case takes on a darker, more dangerous aspect.",
+    "poster": "https://image.tmdb.org/t/p/w500/qJf2TzE8nRTFbFMPJNW6c8mI0KU.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/dZM71rHXh3Oo3WZlw8YpMMsoVB5.jpg",
+    "badge": "Top Rated",
+    "trailerKey": "dUzCu3LntU8",
+    "cast": [
+      "Richard Gere",
+      "Laura Linney",
+      "Edward Norton",
+      "John Mahoney",
+      "Alfre Woodard"
+    ]
+  },
+  {
+    "id": "tt0167404",
+    "title": "The Sixth Sense",
+    "year": 1999,
+    "runtime": 107,
+    "rating": 8,
+    "genres": [
+      "Mystery",
+      "Thriller",
+      "Drama"
+    ],
+    "overview": "Following an unexpected tragedy, child psychologist Malcolm Crowe meets a nine year old boy named Cole Sear, who is hiding a dark secret.",
+    "poster": "https://image.tmdb.org/t/p/w500/vOyfUXNFSnaTk7Vk5AjpsKTUWsu.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/6TjllWT3cGrPFyqDXurVZ3L8bBi.jpg",
+    "badge": "Top Rated",
+    "trailerKey": "HXG4HTIlc1U",
+    "cast": [
+      "Bruce Willis",
+      "Haley Joel Osment",
+      "Toni Collette",
+      "Olivia Williams",
+      "Trevor Morgan"
+    ]
+  },
+  {
+    "id": "tt0266697",
+    "title": "Kill Bill: Vol. 1",
+    "year": 2003,
+    "runtime": 111,
+    "rating": 8,
+    "genres": [
+      "Action",
+      "Crime"
+    ],
+    "overview": "An assassin is shot by her ruthless employer, Bill, and other members of their assassination circle – but she lives to plot her vengeance.",
+    "poster": "https://image.tmdb.org/t/p/w500/v7TaX8kXMXs5yFFGR41guUDNcnB.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/iffzIhuLAO38Po6sh1s6ZEVwlNL.jpg",
+    "badge": "Top Rated",
+    "trailerKey": "sXwXk3jcrfU",
+    "cast": [
+      "Uma Thurman",
+      "Lucy Liu",
+      "Vivica A. Fox",
+      "Daryl Hannah",
+      "David Carradine"
+    ]
+  },
+  {
+    "id": "tt0378194",
+    "title": "Kill Bill: Vol. 2",
+    "year": 2004,
+    "runtime": 136,
+    "rating": 7.9,
+    "genres": [
+      "Action",
+      "Crime",
+      "Thriller"
+    ],
+    "overview": "The Bride unwaveringly continues on her roaring rampage of revenge against the band of assassins who had tried to kill her and her unborn child. She visits each of her former associates one-by-one, checking off the victims on her Death List Five until there's nothing left to do … but kill Bill.",
+    "poster": "https://image.tmdb.org/t/p/w500/2yhg0mZQMhDyvUQ4rG1IZ4oIA8L.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/pgG6tzJzC8mjGqhaT8IWwEk00xf.jpg",
+    "badge": "Top Rated",
+    "trailerKey": "q2h6EFk36kI",
+    "cast": [
+      "Uma Thurman",
+      "David Carradine",
+      "Daryl Hannah",
+      "Michael Madsen",
+      "Gordon Liu Chia-Hui"
+    ]
+  },
+  {
+    "id": "tt0093389",
+    "title": "The Last Emperor",
+    "year": 1987,
+    "runtime": 163,
+    "rating": 7.6,
+    "genres": [
+      "Drama",
+      "History"
+    ],
+    "overview": "A dramatic history of Pu Yi, the last of the Emperors of China, from his lofty birth and brief reign in the Forbidden City, the object of worship by half a billion people; through his abdication, his decline and dissolute lifestyle; his exploitation by the invading Japanese, and finally to his obscure existence as just another peasant worker in the People's Republic.",
+    "poster": "https://image.tmdb.org/t/p/w500/7TILJhdeJAaEyDiwvJZMo9SQBoe.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/k29qVmwWwR0i5A1UMIws1Vmv6hV.jpg",
+    "badge": "Top Rated",
+    "trailerKey": "uJilPHcnnjw",
+    "cast": [
+      "John Lone",
+      "Joan Chen",
+      "Peter O'Toole",
+      "Ruocheng Ying",
+      "Victor Wong"
+    ]
+  },
+  {
+    "id": "tt0118715",
+    "title": "The Big Lebowski",
+    "year": 1998,
+    "runtime": 117,
+    "rating": 7.8,
+    "genres": [
+      "Comedy",
+      "Crime"
+    ],
+    "overview": "Jeffrey 'The Dude' Lebowski, a Los Angeles slacker who only wants to bowl and drink White Russians, is mistaken for another Jeffrey Lebowski, a wheelchair-bound millionaire, and finds himself dragged into a strange series of events involving nihilists, adult film producers, ferrets, errant toes, and large sums of money.",
+    "poster": "https://image.tmdb.org/t/p/w500/3bv6WAp6BSxxYvB5ozKFUYuRA8C.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/hXsy4XCCHrUk81XoRhcooyWejao.jpg",
+    "badge": "Trending",
+    "trailerKey": "GiwMMziJdqg",
+    "cast": [
+      "Jeff Bridges",
+      "John Goodman",
+      "Julianne Moore",
+      "Steve Buscemi",
+      "David Huddleston"
+    ]
+  },
+  {
+    "id": "tt0063350",
+    "title": "Night of the Living Dead",
+    "year": 1968,
+    "runtime": 96,
+    "rating": 7.6,
+    "genres": [
+      "Horror",
+      "Thriller",
+      "Science Fiction"
+    ],
+    "overview": "A ragtag group barricade themselves in an old Pennsylvania farmhouse to remain safe from a horde of flesh-eating ghouls ravaging the Northeast.",
+    "poster": "https://image.tmdb.org/t/p/w500/rb2NWyb008u1EcKCOyXs2Nmj0ra.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/5KtmBSqFtHY3I9t8lgH27Mc0bqY.jpg",
+    "badge": "Top Rated",
+    "trailerKey": "V5XwrRFP7Zw",
+    "cast": [
+      "Judith O'Dea",
+      "Duane Jones",
+      "Marilyn Eastman",
+      "Karl Hardman",
+      "Judith Ridley"
+    ]
+  },
+  {
+    "id": "tt0078346",
+    "title": "Superman",
+    "year": 1978,
+    "runtime": 144,
+    "rating": 7.2,
+    "genres": [
+      "Science Fiction",
+      "Action",
+      "Adventure"
+    ],
+    "overview": "Mild-mannered Clark Kent works as a reporter at the Daily Planet alongside his crush, Lois Lane. Clark must summon his superhero alter-ego when the nefarious Lex Luthor launches a plan to take over the world.",
+    "poster": "https://image.tmdb.org/t/p/w500/d7px1FQxW4tngdACVRsCSaZq0Xl.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/p2zBTOd4JdmNhkRWHmjKg7hk3s1.jpg",
+    "badge": "Top Rated",
+    "trailerKey": "xXyuUbtpmxE",
+    "cast": [
+      "Christopher Reeve",
+      "Margot Kidder",
+      "Gene Hackman",
+      "Marlon Brando",
+      "Ned Beatty"
+    ]
+  },
+  {
+    "id": "tt0097165",
+    "title": "Dead Poets Society",
+    "year": 1989,
+    "runtime": 129,
+    "rating": 8.3,
+    "genres": [
+      "Drama"
+    ],
+    "overview": "At an elite, old-fashioned boarding school in New England, a passionate English teacher inspires his students to rebel against convention and seize the potential of every day, courting the disdain of the stern headmaster.",
+    "poster": "https://image.tmdb.org/t/p/w500/erzbMlcNHOdx24AXOcn2ZKA7R1q.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/lFIXZpwwlF9hg8NM3RazaIJDuaj.jpg",
+    "badge": "Top Rated",
+    "trailerKey": "s_jsDreXFZU",
+    "cast": [
+      "Robin Williams",
+      "Robert Sean Leonard",
+      "Ethan Hawke",
+      "Josh Charles",
+      "Gale Hansen"
+    ]
+  },
+  {
+    "id": "tt0091763",
+    "title": "Platoon",
+    "year": 1986,
+    "runtime": 120,
+    "rating": 7.8,
+    "genres": [
+      "Drama",
+      "War",
+      "Action"
+    ],
+    "overview": "As a young and naive recruit in Vietnam, Chris Taylor faces a moral crisis when confronted with the horrors of war and the duality of man.",
+    "poster": "https://image.tmdb.org/t/p/w500/m3mmFkPQKvPZq5exmh0bDuXlD9T.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/vr0gwTvit5pTZs2wXOkvpsxCfli.jpg",
+    "badge": "Top Rated",
+    "trailerKey": "R8weLPF4qBQ",
+    "cast": [
+      "Charlie Sheen",
+      "Willem Dafoe",
+      "Tom Berenger",
+      "Kevin Dillon",
+      "Forest Whitaker"
+    ]
+  },
+  {
+    "id": "tt0095016",
+    "title": "Die Hard",
+    "year": 1988,
+    "runtime": 132,
+    "rating": 7.8,
+    "genres": [
+      "Action",
+      "Thriller"
+    ],
+    "overview": "High above the city of L.A. a team of terrorists has seized a building, taken hostages, and declared war. One man has manages to escape... An off-duty cop hiding somewhere inside. He's alone, tired... and the only chance anyone has got.",
+    "poster": "https://image.tmdb.org/t/p/w500/7Bjd8kfmDSOzpmhySpEhkUyK2oH.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/bvk2AAH64lP2YZs02Q3jskfHT8j.jpg",
+    "badge": "Trending",
+    "trailerKey": "4Wi28Vsi_ZU",
+    "cast": [
+      "Bruce Willis",
+      "Alan Rickman",
+      "Alexander Godunov",
+      "Bonnie Bedelia",
+      "Reginald VelJohnson"
+    ]
+  },
+  {
+    "id": "tt0114746",
+    "title": "Twelve Monkeys",
+    "year": 1995,
+    "runtime": 129,
+    "rating": 7.6,
+    "genres": [
+      "Science Fiction",
+      "Thriller",
+      "Mystery"
+    ],
+    "overview": "In the year 2035, convict James Cole reluctantly volunteers to be sent back in time to discover the origin of a deadly virus that wiped out nearly all of the earth's population and forced the survivors into underground communities. But when Cole is mistakenly sent to 1990 instead of 1996, he's arrested and locked up in a mental hospital. There he meets psychiatrist Dr. Kathryn Railly and the son of a famous virus expert who may hold the key to the Army of the 12 Monkeys; thought to be responsible for unleashing the killer disease.",
+    "poster": "https://image.tmdb.org/t/p/w500/gt3iyguaCIw8DpQZI1LIN5TohM2.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/mKIkGoyuR71qz6FdiEiOjxvBQcS.jpg",
+    "badge": "Top Rated",
+    "trailerKey": "Xwh1xBzsc1Q",
+    "cast": [
+      "Bruce Willis",
+      "Madeleine Stowe",
+      "Brad Pitt",
+      "Christopher Plummer",
+      "David Morse"
+    ]
+  },
+  {
+    "id": "tt0120689",
+    "title": "The Green Mile",
+    "year": 1999,
+    "runtime": 189,
+    "rating": 8.5,
+    "genres": [
+      "Fantasy",
+      "Drama",
+      "Crime"
+    ],
+    "overview": "A supernatural tale set on death row in a Southern prison, where gentle giant John Coffey possesses the mysterious power to heal people's ailments. When the cell block's head guard, Paul Edgecomb, recognizes Coffey's miraculous gift, he tries desperately to help stave off the condemned man's execution.",
+    "poster": "https://image.tmdb.org/t/p/w500/8VG8fDNiy50H4FedGwdSVUPoaJe.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/b6HWTOxn1xevvyHU2K9ICvaRU6g.jpg",
+    "badge": "Top Rated",
+    "trailerKey": "Bg7epsq0OIQ",
+    "cast": [
+      "Tom Hanks",
+      "David Morse",
+      "Bonnie Hunt",
+      "Michael Clarke Duncan",
+      "James Cromwell"
+    ]
+  },
+  {
+    "id": "tt0245712",
+    "title": "Amores Perros",
+    "year": 2000,
+    "runtime": 154,
+    "rating": 7.6,
+    "genres": [
+      "Drama",
+      "Thriller"
+    ],
+    "overview": "A fatalistic car crash in Mexico city sets off a chain of events in the lives of three people: a supermodel, a young man wanting to run off with his sister-in-law, and a homeless man.",
+    "poster": "https://image.tmdb.org/t/p/w500/A4lH22nlFF7MdalGfcvSrlC1ttt.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/tJTRLtdKPeVT8HORSbeHpdb8BKg.jpg",
+    "badge": "Top Rated",
+    "trailerKey": "_P29GF_NbDc",
+    "cast": [
+      "Emilio Echevarría",
+      "Gael García Bernal",
+      "Vanessa Bauche",
+      "Goya Toledo",
+      "Álvaro Guerrero"
+    ]
+  },
+  {
+    "id": "tt0268978",
+    "title": "A Beautiful Mind",
+    "year": 2001,
+    "runtime": 135,
+    "rating": 7.9,
+    "genres": [
+      "Drama",
+      "Romance"
+    ],
+    "overview": "From the heights of notoriety to the depths of depravity, John Forbes Nash Jr. experiences it all. As a brilliant but socially awkward mathematician, he made a groundbreaking discovery early in his career and stands on the brink of international acclaim. But as the handsome and arrogant Nash accepts secret work in cryptography, he becomes entangled in a mysterious conspiracy. His life takes a nightmarish turn and he soon finds himself on a painful and harrowing journey of self-discovery.",
+    "poster": "https://image.tmdb.org/t/p/w500/rEIg5yJdNOt9fmX4P8gU9LeNoTQ.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/hCJFWTPghXCwwSpvPpAoIB8318Q.jpg",
+    "badge": "Top Rated",
+    "trailerKey": "yC2VpkVMtXY",
+    "cast": [
+      "Russell Crowe",
+      "Jennifer Connelly",
+      "Ed Harris",
+      "Paul Bettany",
+      "Christopher Plummer"
+    ]
+  },
+  {
+    "id": "tt0265086",
+    "title": "Black Hawk Down",
+    "year": 2001,
+    "runtime": 145,
+    "rating": 7.4,
+    "genres": [
+      "Action",
+      "War",
+      "History"
+    ],
+    "overview": "When U.S. Rangers and an elite Delta Force team attempt to kidnap two underlings of a Somali warlord, their Black Hawk helicopters are shot down, and the Americans suffer heavy casualties, facing intense fighting from the militia on the ground.",
+    "poster": "https://image.tmdb.org/t/p/w500/7fU5dSqKRL4XHeEUz62rCKBfYok.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/7jaNOECZG8uS1tlq69HsY5xY8P9.jpg",
+    "badge": "Trending",
+    "trailerKey": "V1UV3Vj4z0w",
+    "cast": [
+      "Josh Hartnett",
+      "Eric Bana",
+      "Ewan McGregor",
+      "Tom Sizemore",
+      "William Fichtner"
+    ]
+  },
+  {
+    "id": "tt0099785",
+    "title": "Home Alone",
+    "year": 1990,
+    "runtime": 103,
+    "rating": 7.5,
+    "genres": [
+      "Comedy",
+      "Family"
+    ],
+    "overview": "Eight-year-old Kevin McCallister makes the most of the situation after his family unwittingly leaves him behind when they go on Christmas vacation. When thieves try to break into his home, he puts up a fight like no other.",
+    "poster": "https://image.tmdb.org/t/p/w500/onTSipZ8R3bliBdKfPtsDuHTdlL.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/ih2xVgeMS8R5WUetYE8Mr9hVTlB.jpg",
+    "badge": "Trending",
+    "trailerKey": "dzdpqRGA1qc",
+    "cast": [
+      "Macaulay Culkin",
+      "Joe Pesci",
+      "Daniel Stern",
+      "John Heard",
+      "Roberts Blossom"
+    ]
+  },
+  {
+    "id": "tt0117500",
+    "title": "The Rock",
+    "year": 1996,
+    "runtime": 137,
+    "rating": 7.2,
+    "genres": [
+      "Action",
+      "Adventure",
+      "Thriller"
+    ],
+    "overview": "When vengeful General Francis X. Hummel seizes control of Alcatraz Island and threatens to launch missiles loaded with deadly chemical weapons into San Francisco, only a young FBI chemical weapons expert and notorious Federal prisoner have the skills to penetrate the impregnable island fortress and take him down.",
+    "poster": "https://image.tmdb.org/t/p/w500/eBcoxveWzzXQrCrwWMGAROcqgpP.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/qDVdTL1KqGmGLGsy7UPA3vksku7.jpg",
+    "badge": "Top Rated",
+    "trailerKey": "a3qcNyjj9ZQ",
+    "cast": [
+      "Sean Connery",
+      "Nicolas Cage",
+      "Ed Harris",
+      "John Spencer",
+      "David Morse"
+    ]
+  },
+  {
+    "id": "tt0120338",
+    "title": "Titanic",
+    "year": 1997,
+    "runtime": 194,
+    "rating": 7.9,
+    "genres": [
+      "Drama",
+      "Romance"
+    ],
+    "overview": "101-year-old Rose DeWitt Bukater tells the story of her life aboard the Titanic, 84 years later. A young Rose boards the ship with her mother and fiancé. Meanwhile, Jack Dawson and Fabrizio De Rossi win third-class tickets aboard the ship. Rose tells the whole story from Titanic's departure through to its death—on its first and last voyage—on April 15, 1912.",
+    "poster": "https://image.tmdb.org/t/p/w500/9xjZS2rlVxm8SFx8kPC3aIGCOYQ.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/xnHVX37XZEp33hhCbYlQFq7ux1J.jpg",
+    "badge": "Top Rated",
+    "trailerKey": "wO44qBPBG4c",
+    "cast": [
+      "Leonardo DiCaprio",
+      "Kate Winslet",
+      "Billy Zane",
+      "Kathy Bates",
+      "Frances Fisher"
+    ]
+  },
+  {
+    "id": "tt0208092",
+    "title": "Snatch",
+    "year": 2000,
+    "runtime": 103,
+    "rating": 7.8,
+    "genres": [
+      "Crime",
+      "Comedy"
+    ],
+    "overview": "Unscrupulous boxing promoters, violent bookies, a Russian gangster, incompetent amateur robbers, and supposedly Jewish jewellers fight to track down a priceless stolen diamond.",
+    "poster": "https://image.tmdb.org/t/p/w500/kJZoAHq1SLDdWjeNGtlHAnGpmFV.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/gTghF8ardwJ48XLHkiapWk3ZmSo.jpg",
+    "badge": "Trending",
+    "trailerKey": "ni4tEtuTccc",
+    "cast": [
+      "Jason Statham",
+      "Alan Ford",
+      "Stephen Graham",
+      "Brad Pitt",
+      "Dennis Farina"
+    ]
+  },
+  {
+    "id": "tt0190590",
+    "title": "O Brother, Where Art Thou?",
+    "year": 2000,
+    "runtime": 107,
+    "rating": 7.3,
+    "genres": [
+      "Adventure",
+      "Comedy",
+      "Crime"
+    ],
+    "overview": "In the deep south during the 1930s, three escaped convicts search for hidden treasure while a relentless lawman pursues them.",
+    "poster": "https://image.tmdb.org/t/p/w500/s9foMAcLg8GEzzQzer04qOGdD1k.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/rbsm633lnt3hKHEpk7FOt3dy82a.jpg",
+    "badge": "Top Rated",
+    "trailerKey": "pi-KDvtUaGQ",
+    "cast": [
+      "George Clooney",
+      "John Turturro",
+      "Tim Blake Nelson",
+      "John Goodman",
+      "Holly Hunter"
+    ]
+  },
+  {
+    "id": "tt0190332",
+    "title": "Crouching Tiger, Hidden Dragon",
+    "year": 2000,
+    "runtime": 120,
+    "rating": 7.4,
+    "genres": [
+      "Adventure",
+      "Drama",
+      "Action",
+      "Romance"
+    ],
+    "overview": "Two warriors in pursuit of a stolen sword and a notorious fugitive are led to an impetuous, physically-skilled, teenage nobleman's daughter, who is at a crossroads in her life.",
+    "poster": "https://image.tmdb.org/t/p/w500/iNDVBFNz4XyYzM9Lwip6atSTFqf.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/nSm9cij9VRrGDoZoS16CPnX0FqK.jpg",
+    "badge": "Top Rated",
+    "trailerKey": "q-HrIQLdaNE",
+    "cast": [
+      "Chow Yun-Fat",
+      "Michelle Yeoh",
+      "Zhang Ziyi",
+      "Chang Chen",
+      "Lung Sihung"
+    ]
+  },
+  {
+    "id": "tt0120735",
+    "title": "Lock, Stock and Two Smoking Barrels",
+    "year": 1998,
+    "runtime": 105,
+    "rating": 8.1,
+    "genres": [
+      "Comedy",
+      "Crime"
+    ],
+    "overview": "A card shark and his unwillingly-enlisted friends need to make a lot of cash quick after losing a sketchy poker match. To do this they decide to pull a heist on a small-time gang who happen to be operating out of the flat next door.",
+    "poster": "https://image.tmdb.org/t/p/w500/6pJB2t3MbQUy9m5pFIBHXLqnqNd.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/cXQH2u7wUIX1eoIdEj51kHXoWhX.jpg",
+    "badge": "Top Rated",
+    "trailerKey": "HY7mRdQuUSw",
+    "cast": [
+      "Vinnie Jones",
+      "Jason Flemyng",
+      "Dexter Fletcher",
+      "Nick Moran",
+      "Jason Statham"
+    ]
+  },
+  {
+    "id": "tt0020629",
+    "title": "All Quiet on the Western Front",
+    "year": 1930,
+    "runtime": 133,
+    "rating": 7.7,
+    "genres": [
+      "Drama",
+      "War"
+    ],
+    "overview": "When a group of idealistic young men join the German Army during the Great War, they are assigned to the Western Front, where their patriotism is destroyed by the harsh realities of combat.",
+    "poster": "https://image.tmdb.org/t/p/w500/1wZUB08igw8iLUgF1r4T6aJD65b.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/yeQGyB8MjpX8KR7rUrP0E3gaviC.jpg",
+    "badge": "Top Rated",
+    "trailerKey": "Qeh3DlBEjAc",
+    "cast": [
+      "Louis Wolheim",
+      "Lew Ayres",
+      "John Wray",
+      "Arnold Lucy",
+      "Ben Alexander"
+    ]
+  },
+  {
+    "id": "tt0052357",
+    "title": "Vertigo",
+    "year": 1958,
+    "runtime": 128,
+    "rating": 8.1,
+    "genres": [
+      "Mystery",
+      "Romance",
+      "Thriller"
+    ],
+    "overview": "A retired San Francisco detective suffering from acrophobia investigates the strange activities of an old friend's wife, all the while becoming dangerously obsessed with her.",
+    "poster": "https://image.tmdb.org/t/p/w500/15uOEfqBNTVtDUT7hGBVCka0rZz.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/rtVwkTqllcmyY4TVOycgVBHppWf.jpg",
+    "badge": "Top Rated",
+    "trailerKey": "UHhsEYDg8GI",
+    "cast": [
+      "James Stewart",
+      "Kim Novak",
+      "Barbara Bel Geddes",
+      "Tom Helmore",
+      "Henry Jones"
+    ]
+  },
+  {
+    "id": "tt0071315",
+    "title": "Chinatown",
+    "year": 1974,
+    "runtime": 130,
+    "rating": 7.9,
+    "genres": [
+      "Crime",
+      "Mystery",
+      "Thriller"
+    ],
+    "overview": "Private eye Jake Gittes lives off of the murky moral climate of sunbaked, pre-World War II Southern California. Hired by a beautiful socialite to investigate her husband's extra-marital affair, Gittes is swept into a maelstrom of double dealings and deadly deceits, uncovering a web of personal and political scandals that come crashing together.",
+    "poster": "https://image.tmdb.org/t/p/w500/kZRSP3FmOcq0xnBulqpUQngJUXY.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/pyvkujOZ5qvY2NlQVC71flfgVWE.jpg",
+    "badge": "Top Rated",
+    "trailerKey": "RKdXf-fiBcw",
+    "cast": [
+      "Jack Nicholson",
+      "Faye Dunaway",
+      "John Huston",
+      "Perry Lopez",
+      "Burt Young"
+    ]
+  },
+  {
+    "id": "tt0080339",
+    "title": "Airplane!",
+    "year": 1980,
+    "runtime": 88,
+    "rating": 7.3,
+    "genres": [
+      "Comedy"
+    ],
+    "overview": "An ex-fighter pilot forced to take over the controls of an airliner when the flight crew succumbs to food poisoning.",
+    "poster": "https://image.tmdb.org/t/p/w500/7Q3efxd3AF1vQjlSxnlerSA7RzN.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/wQyvrsNSTzFVEGgarZbFkFyIciy.jpg",
+    "badge": "Trending",
+    "trailerKey": "HMnVs287AJ4",
+    "cast": [
+      "Robert Hays",
+      "Julie Hagerty",
+      "Leslie Nielsen",
+      "Kareem Abdul-Jabbar",
+      "Lloyd Bridges"
+    ]
+  },
+  {
+    "id": "tt0083987",
+    "title": "Gandhi",
+    "year": 1982,
+    "runtime": 192,
+    "rating": 7.6,
+    "genres": [
+      "Drama",
+      "History"
+    ],
+    "overview": "In the early years of the 20th century, Mohandas K. Gandhi, a British-trained lawyer, forsakes all worldly possessions to take up the cause of Indian independence. Faced with armed resistance from the British government, Gandhi adopts a policy of 'passive resistance', endeavouring to win freedom for his people without resorting to bloodshed.",
+    "poster": "https://image.tmdb.org/t/p/w500/rOXftt7SluxskrFrvU7qFJa5zeN.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/AsXHPS2U58MDAkoEJUT7Vlxndfu.jpg",
+    "badge": "Top Rated",
+    "trailerKey": "vziq3CA_C30",
+    "cast": [
+      "Ben Kingsley",
+      "Candice Bergen",
+      "Edward Fox",
+      "John Gielgud",
+      "Trevor Howard"
+    ]
+  },
+  {
+    "id": "tt0086250",
+    "title": "Scarface",
+    "year": 1983,
+    "runtime": 170,
+    "rating": 8.2,
+    "genres": [
+      "Action",
+      "Crime",
+      "Drama"
+    ],
+    "overview": "After getting a green card in exchange for assassinating a Cuban government official, Tony Montana stakes a claim on the drug trade in Miami. Viciously murdering anyone who stands in his way, Tony eventually becomes the biggest drug lord in the state, controlling nearly all the cocaine that comes through Miami. But increased pressure from the police, wars with Colombian drug cartels and his own drug-fueled paranoia serve to fuel the flames of his eventual downfall.",
+    "poster": "https://image.tmdb.org/t/p/w500/iQ5ztdjvteGeboxtmRdXEChJOHh.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/1qM2BYNE11Viby8ImC9LC00DgDr.jpg",
+    "badge": "Top Rated",
+    "trailerKey": "lZMIrD36MG8",
+    "cast": [
+      "Al Pacino",
+      "Steven Bauer",
+      "Michelle Pfeiffer",
+      "Mary Elizabeth Mastrantonio",
+      "Robert Loggia"
+    ]
+  },
+  {
+    "id": "tt0087332",
+    "title": "Ghostbusters",
+    "year": 1984,
+    "runtime": 105,
+    "rating": 7.5,
+    "genres": [
+      "Comedy",
+      "Fantasy"
+    ],
+    "overview": "After losing their university jobs, three parapsychologists start a ghost-catching business in New York City and uncover a supernatural threat that could destroy the world.",
+    "poster": "https://image.tmdb.org/t/p/w500/7E8nLijS9AwwUEPu2oFYOVKhdFA.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/c6yfABGVKuB5cjoOwdX4AJMlzUz.jpg",
+    "badge": "Trending",
+    "trailerKey": "msq0hZSgZdM",
+    "cast": [
+      "Bill Murray",
+      "Dan Aykroyd",
+      "Sigourney Weaver",
+      "Harold Ramis",
+      "Rick Moranis"
+    ]
+  },
+  {
+    "id": "tt0470752",
+    "title": "Ex Machina",
+    "year": 2015,
+    "runtime": 108,
+    "rating": 7.6,
+    "genres": [
+      "Drama",
+      "Science Fiction"
+    ],
+    "overview": "Caleb, a coder at the world's largest internet company, wins a competition to spend a week at a private mountain retreat belonging to Nathan, the reclusive CEO of the company. But when Caleb arrives at the remote location he finds that he will have to participate in a strange and fascinating experiment in which he must interact with the world's first true artificial intelligence, housed in the body of a beautiful robot girl.",
+    "poster": "https://image.tmdb.org/t/p/w500/dmJW8IAKHKxFNiUnoDR7JfsK7Rp.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/uqOuJ50EtTj7kkDIXP8LCg7G45D.jpg",
+    "badge": "Top Rated",
+    "trailerKey": "sDkEF7Db7Gw",
+    "cast": [
+      "Domhnall Gleeson",
+      "Alicia Vikander",
+      "Oscar Isaac",
+      "Sonoya Mizuno",
+      "Corey Johnson"
+    ]
+  },
+  {
+    "id": "tt0092005",
+    "title": "Stand by Me",
+    "year": 1986,
+    "runtime": 89,
+    "rating": 7.8,
+    "genres": [
+      "Crime",
+      "Drama"
+    ],
+    "overview": "After learning that a boy their age has been accidentally killed near their rural homes, four boys decide to go see the body. Gordie, Vern, Chris, and Teddy encounter a mean junk man and a marsh full of leeches, but they also learn more about one another and their very different home lives. Just a lark at first, the boys' adventure evolves into a defining event in their lives.",
+    "poster": "https://image.tmdb.org/t/p/w500/vz0w9BSehcqjDcJOjRaCk7fgJe7.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/yjGllQUm28R4X9xD9T5xMszirgw.jpg",
+    "badge": "Top Rated",
+    "trailerKey": "2rBenGsz23E",
+    "cast": [
+      "Wil Wheaton",
+      "River Phoenix",
+      "Corey Feldman",
+      "Jerry O'Connell",
+      "Kiefer Sutherland"
+    ]
+  },
+  {
+    "id": "tt0093779",
+    "title": "The Princess Bride",
+    "year": 1987,
+    "runtime": 99,
+    "rating": 7.7,
+    "genres": [
+      "Adventure",
+      "Fantasy",
+      "Romance",
+      "Family"
+    ],
+    "overview": "In this enchantingly cracked fairy tale, the beautiful Princess Buttercup and the dashing Westley must overcome staggering odds to find happiness amid six-fingered swordsmen, murderous princes, Sicilians and rodents of unusual size. But even death can't stop these true lovebirds from triumphing.",
+    "poster": "https://image.tmdb.org/t/p/w500/2FC9L9MrjBoGHYjYZjdWQdopVYb.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/2CisgvF2HcIVnbMZbSjASCtSgEb.jpg",
+    "badge": "Top Rated",
+    "trailerKey": "KmXptjknRa8",
+    "cast": [
+      "Cary Elwes",
+      "Robin Wright",
+      "Mandy Patinkin",
+      "Chris Sarandon",
+      "Christopher Guest"
+    ]
+  },
+  {
+    "id": "tt0084787",
+    "title": "The Thing",
+    "year": 1982,
+    "runtime": 109,
+    "rating": 8.1,
+    "genres": [
+      "Horror",
+      "Mystery",
+      "Science Fiction"
+    ],
+    "overview": "A research team in Antarctica is hunted by a shape-shifting alien that assumes the appearance of its victims.",
+    "poster": "https://image.tmdb.org/t/p/w500/tzGY49kseSE9QAKk47uuDGwnSCu.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/r9leYNa8nTRCceZrZhP1DXkgKVb.jpg",
+    "badge": "Top Rated",
+    "trailerKey": "ySvzHdtCiWE",
+    "cast": [
+      "Kurt Russell",
+      "Wilford Brimley",
+      "T.K. Carter",
+      "David Clennon",
+      "Keith David"
+    ]
+  },
+  {
+    "id": "tt0101414",
+    "title": "Beauty and the Beast",
+    "year": 1991,
+    "runtime": 84,
+    "rating": 7.7,
+    "genres": [
+      "Romance",
+      "Family",
+      "Animation",
+      "Fantasy"
+    ],
+    "overview": "Follow the adventures of Belle, a bright young woman who finds herself in the castle of a prince who's been turned into a mysterious beast. With the help of the castle's enchanted staff, Belle soon learns the most important lesson of all -- that true beauty comes from within.",
+    "poster": "https://image.tmdb.org/t/p/w500/hUJ0UvQ5tgE2Z9WpfuduVSdiCiU.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/fW4ZCoEZRBqLAJGFQ2g5AdAfPQR.jpg",
+    "badge": "Top Rated",
+    "trailerKey": "UUVpyeS_fVw",
+    "cast": [
+      "Paige O'Hara",
+      "Robby Benson",
+      "Richard White",
+      "Jerry Orbach",
+      "David Ogden Stiers"
+    ]
+  },
+  {
+    "id": "tt0105695",
+    "title": "Unforgiven",
+    "year": 1992,
+    "runtime": 130,
+    "rating": 7.9,
+    "genres": [
+      "Western"
+    ],
+    "overview": "William Munny is a retired, once-ruthless killer turned gentle widower and hog farmer. To help support his two motherless children, he accepts one last bounty-hunter mission to find the men who brutalized a prostitute. Joined by his former partner and a cocky greenhorn, he takes on a corrupt sheriff.",
+    "poster": "https://image.tmdb.org/t/p/w500/54roTwbX9fltg85zjsmrooXAs12.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/rvRGFevvZK48onX0PYI1eQLbuJd.jpg",
+    "badge": "Top Rated",
+    "trailerKey": "amE57OniG9Y",
+    "cast": [
+      "Clint Eastwood",
+      "Gene Hackman",
+      "Morgan Freeman",
+      "Jaimz Woolvett",
+      "Richard Harris"
+    ]
+  },
+  {
+    "id": "tt0110148",
+    "title": "Interview with the Vampire",
+    "year": 1994,
+    "runtime": 123,
+    "rating": 7.4,
+    "genres": [
+      "Horror",
+      "Drama",
+      "Fantasy"
+    ],
+    "overview": "A vampire relates his epic life story of love, betrayal, loneliness, and dark hunger to an over-curious reporter.",
+    "poster": "https://image.tmdb.org/t/p/w500/2162lAT2MP36MyJd2sttmj5du5T.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/3fChciF2G1wXHsyTfJD9y7uN6Il.jpg",
+    "badge": "Top Rated",
+    "trailerKey": "qmFYu8x46VY",
+    "cast": [
+      "Tom Cruise",
+      "Brad Pitt",
+      "Antonio Banderas",
+      "Christian Slater",
+      "Stephen Rea"
+    ]
+  },
+  {
+    "id": "tt0112579",
+    "title": "The Bridges of Madison County",
+    "year": 1995,
+    "runtime": 135,
+    "rating": 7.7,
+    "genres": [
+      "Drama",
+      "Romance"
+    ],
+    "overview": "Photographer Robert Kincaid wanders into the life of housewife Francesca Johnson for four days in the 1960s.",
+    "poster": "https://image.tmdb.org/t/p/w500/aCBrhOQjhG397GLkEZ49zReQEKX.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/4TnGcUsyd6ixuLWHaaEG5BGkAIp.jpg",
+    "badge": "Top Rated",
+    "trailerKey": "ZoJJkAQV0Bg",
+    "cast": [
+      "Meryl Streep",
+      "Clint Eastwood",
+      "Annie Corley",
+      "Victor Slezak",
+      "Jim Haynie"
+    ]
+  },
+  {
+    "id": "tt0116282",
+    "title": "Fargo",
+    "year": 1996,
+    "runtime": 98,
+    "rating": 7.9,
+    "genres": [
+      "Crime",
+      "Drama",
+      "Thriller"
+    ],
+    "overview": "Jerry, a small-town Minnesota car salesman is bursting at the seams with debt... but he's got a plan. He's going to hire two thugs to kidnap his wife in a scheme to collect a hefty ransom from his wealthy father-in-law. It's going to be a snap and nobody's going to get hurt... until people start dying. Enter Police Chief Marge, a coffee-drinking, parka-wearing - and extremely pregnant - investigator who'll stop at nothing to get her man. And if you think her small-time investigative skills will give the crooks a run for their ransom... you betcha!",
+    "poster": "https://image.tmdb.org/t/p/w500/rt7cpEr1uP6RTZykBFhBTcRaKvG.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/747dgDfL5d8esobk7h4odaOFhUq.jpg",
+    "badge": "Top Rated",
+    "trailerKey": "aoOZDiswNaw",
+    "cast": [
+      "Frances McDormand",
+      "William H. Macy",
+      "Steve Buscemi",
+      "Peter Stormare",
+      "Harve Presnell"
+    ]
+  },
+  {
+    "id": "tt0116209",
+    "title": "The English Patient",
+    "year": 1996,
+    "runtime": 162,
+    "rating": 7.1,
+    "genres": [
+      "Drama",
+      "Romance",
+      "War"
+    ],
+    "overview": "In the 1930s, Count Almásy is a Hungarian map maker employed by the Royal Geographical Society to chart the vast expanses of the Sahara Desert along with several other prominent explorers. As World War II unfolds, Almásy enters into a world of love, betrayal, and politics.",
+    "poster": "https://image.tmdb.org/t/p/w500/8eHHqMg8qEYtVw8LQLygsHXSR2q.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/em5kAUF8QbwThG5BCqVgFomxNT5.jpg",
+    "badge": "Top Rated",
+    "trailerKey": "Xk_LRcOFT0c",
+    "cast": [
+      "Ralph Fiennes",
+      "Juliette Binoche",
+      "Willem Dafoe",
+      "Kristin Scott Thomas",
+      "Naveen Andrews"
+    ]
+  },
+  {
+    "id": "tt0119488",
+    "title": "L.A. Confidential",
+    "year": 1997,
+    "runtime": 138,
+    "rating": 7.8,
+    "genres": [
+      "Crime",
+      "Mystery",
+      "Thriller"
+    ],
+    "overview": "Three detectives in the corrupt and brutal L.A. police force of the 1950s use differing methods to uncover a conspiracy behind the shotgun slayings of the patrons at an all-night diner.",
+    "poster": "https://image.tmdb.org/t/p/w500/lWCgf5sD5FpMljjpkRhcC8pXcch.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/hUn13Hom8OWMYpR1ay0diwswwdP.jpg",
+    "badge": "Top Rated",
+    "trailerKey": "QeIoelqDzsA",
+    "cast": [
+      "Kevin Spacey",
+      "Russell Crowe",
+      "Guy Pearce",
+      "James Cromwell",
+      "Kim Basinger"
+    ]
+  },
+  {
+    "id": "tt0119822",
+    "title": "As Good as It Gets",
+    "year": 1997,
+    "runtime": 139,
+    "rating": 7.4,
+    "genres": [
+      "Drama",
+      "Comedy",
+      "Romance"
+    ],
+    "overview": "A misanthropic author, a single mother and waitress, and a gay artist form an unlikely friendship after the artist is assaulted in a robbery.",
+    "poster": "https://image.tmdb.org/t/p/w500/xXxuJPNUDZ0vjsAXca0O5p3leVB.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/x7y8ezKtU1vRInk0dmbvDoKgJ8u.jpg",
+    "badge": "Top Rated",
+    "trailerKey": "t2d89afgtqg",
+    "cast": [
+      "Jack Nicholson",
+      "Helen Hunt",
+      "Greg Kinnear",
+      "Cuba Gooding Jr.",
+      "Shirley Knight"
+    ]
+  },
+  {
+    "id": "tt0091530",
+    "title": "The Mission",
+    "year": 1986,
+    "runtime": 125,
+    "rating": 7.4,
+    "genres": [
+      "Adventure",
+      "Drama",
+      "Action",
+      "History"
+    ],
+    "overview": "When a Spanish Jesuit goes into the South American wilderness to build a mission in the hope of converting the Indians of the region, a slave hunter is converted and joins his mission. When Spain sells the colony to Portugal, they are forced to defend all they have built against the Portuguese aggressors.",
+    "poster": "https://image.tmdb.org/t/p/w500/6K9cG6LOOtySZF4D4xBu1MApC1N.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/izgDdMvuRvTtA2azhKwPvfITZU1.jpg",
+    "badge": "Top Rated",
+    "trailerKey": "HU14R9hbUFc",
+    "cast": [
+      "Robert De Niro",
+      "Jeremy Irons",
+      "Ray McAnally",
+      "Aidan Quinn",
+      "Liam Neeson"
+    ]
+  },
+  {
+    "id": "tt0140352",
+    "title": "The Insider",
+    "year": 1999,
+    "runtime": 158,
+    "rating": 7.5,
+    "genres": [
+      "Drama",
+      "Thriller"
+    ],
+    "overview": "A research chemist comes under personal and professional attack when he decides to appear in a 60 Minutes exposé on Big Tobacco.",
+    "poster": "https://image.tmdb.org/t/p/w500/w695X0FvTlBCS7GSLHNILnrfqPm.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/2GIr0LArTvO33HQVPEdp49FLdNV.jpg",
+    "badge": "Top Rated",
+    "trailerKey": "P-_ZdJxgwcU",
+    "cast": [
+      "Al Pacino",
+      "Russell Crowe",
+      "Christopher Plummer",
+      "Diane Venora",
+      "Philip Baker Hall"
+    ]
+  },
+  {
+    "id": "tt0162222",
+    "title": "Cast Away",
+    "year": 2000,
+    "runtime": 143,
+    "rating": 7.7,
+    "genres": [
+      "Adventure",
+      "Drama"
+    ],
+    "overview": "Chuck Noland, a top international manager for FedEx, and Kelly, a Ph.D. student, are in love and heading towards marriage. Then Chuck's plane to Malaysia crashes at sea during a terrible storm. He's the only survivor, and finds himself marooned on a desolate island. With no way to escape, Chuck must find ways to survive in his new home.",
+    "poster": "https://image.tmdb.org/t/p/w500/7lLJgKnAicAcR5UEuo8xhSMj18w.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/oCFVYPXI4IfhtF3GapU2jkDicDI.jpg",
+    "badge": "Top Rated",
+    "trailerKey": "4tVklCz2jcI",
+    "cast": [
+      "Tom Hanks",
+      "Helen Hunt",
+      "Chris Noth",
+      "Paul Sanchez",
+      "Lari White"
+    ]
+  },
+  {
+    "id": "tt0477348",
+    "title": "No Country for Old Men",
+    "year": 2007,
+    "runtime": 122,
+    "rating": 8,
+    "genres": [
+      "Crime",
+      "Thriller",
+      "Western"
+    ],
+    "overview": "Llewelyn Moss stumbles upon dead bodies, $2 million and a hoard of heroin in a Texas desert, but methodical killer Anton Chigurh comes looking for it, with local sheriff Ed Tom Bell hot on his trail. The roles of prey and predator blur as the violent pursuit of money and justice collide.",
+    "poster": "https://image.tmdb.org/t/p/w500/uB7RDZby43Wvu8SKGHHTwGyTDBX.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/gddUsvfyySrM5k8B8wwJy2VRlBx.jpg",
+    "badge": "Top Rated",
+    "trailerKey": "A0oNrgumrlE",
+    "cast": [
+      "Javier Bardem",
+      "Tommy Lee Jones",
+      "Josh Brolin",
+      "Woody Harrelson",
+      "Kelly Macdonald"
+    ]
+  },
+  {
+    "id": "tt1454029",
+    "title": "The Help",
+    "year": 2011,
+    "runtime": 146,
+    "rating": 8.2,
+    "genres": [
+      "Drama"
+    ],
+    "overview": "Aibileen Clark is a middle-aged African-American maid who has spent her life raising white children and has recently lost her only son; Minny Jackson is an African-American maid who has often offended her employers despite her family's struggles with money and her desperate need for jobs; and Eugenia \"Skeeter\" Phelan is a young white woman who has recently moved back home after graduating college to find out her childhood maid has mysteriously disappeared. These three stories intertwine to explain how life in Jackson, Mississippi revolves around \"the help\"; yet they are always kept at a certain distance because of racial lines.",
+    "poster": "https://image.tmdb.org/t/p/w500/3kmfoWWEc9Vtyuaf9v5VipRgdjx.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/wyvUmyzqGOBDyqLHRSukGDjI7bH.jpg",
+    "badge": "Top Rated",
+    "trailerKey": "3eajzW3XW7Q",
+    "cast": [
+      "Emma Stone",
+      "Viola Davis",
+      "Bryce Dallas Howard",
+      "Octavia Spencer",
+      "Jessica Chastain"
+    ]
+  },
+  {
+    "id": "tt0335345",
+    "title": "The Passion of the Christ",
+    "year": 2004,
+    "runtime": 127,
+    "rating": 7.5,
+    "genres": [
+      "Drama"
+    ],
+    "overview": "A graphic portrayal of the last twelve hours of Jesus of Nazareth's life.",
+    "poster": "https://image.tmdb.org/t/p/w500/rBM5o2HpmCfDejuIPybI09tkY3V.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/4840rkbpsiuow5ew155oVKcqJwj.jpg",
+    "badge": "Top Rated",
+    "trailerKey": "4Aif1qEB_JU",
+    "cast": [
+      "Jim Caviezel",
+      "Maia Morgenstern",
+      "Christo Jivkov",
+      "Francesco De Vito",
+      "Monica Bellucci"
+    ]
+  },
+  {
+    "id": "tt0253474",
+    "title": "The Pianist",
+    "year": 2002,
+    "runtime": 150,
+    "rating": 8.4,
+    "genres": [
+      "Drama",
+      "War"
+    ],
+    "overview": "The true story of pianist Władysław Szpilman's experiences in Warsaw during the Nazi occupation. When the Jews of the city find themselves forced into a ghetto, Szpilman finds work playing in a café; and when his family is deported in 1942, he stays behind, works for a while as a laborer, and eventually goes into hiding in the ruins of the war-torn city.",
+    "poster": "https://image.tmdb.org/t/p/w500/2hFvxCCWrTmCYwfy7yum0GKRi3Y.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/c0fB9xk7D1aVb3Bg2rk2SVJcGn.jpg",
+    "badge": "Top Rated",
+    "trailerKey": "og9hFxxdSOg",
+    "cast": [
+      "Adrien Brody",
+      "Thomas Kretschmann",
+      "Frank Finlay",
+      "Maureen Lipman",
+      "Emilia Fox"
+    ]
+  },
+  {
+    "id": "tt0311113",
+    "title": "Master and Commander: The Far Side of the World",
+    "year": 2003,
+    "runtime": 138,
+    "rating": 7.2,
+    "genres": [
+      "Adventure",
+      "Drama",
+      "War"
+    ],
+    "overview": "After an abrupt and violent encounter with a French warship inflicts severe damage upon his ship, a captain of the British Royal Navy begins a chase over two oceans to capture or destroy the enemy, though he must weigh his commitment to duty and ferocious pursuit of glory against the safety of his devoted crew, including the ship's thoughtful surgeon, his best friend.",
+    "poster": "https://image.tmdb.org/t/p/w500/s1cVTQEZYn4nSjZLnFbzLP0j8y2.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/zMHyNxNt4zhL939XX8QLBW3gWfu.jpg",
+    "badge": "Top Rated",
+    "trailerKey": "tHTHCNYiiHk",
+    "cast": [
+      "Russell Crowe",
+      "Paul Bettany",
+      "James D'Arcy",
+      "Robert Pugh",
+      "David Threlfall"
+    ]
+  },
+  {
+    "id": "tt0344510",
+    "title": "A Very Long Engagement",
+    "year": 2004,
+    "runtime": 133,
+    "rating": 7.3,
+    "genres": [
+      "Drama",
+      "Romance",
+      "War"
+    ],
+    "overview": "Young Frenchwoman Mathilde searches for the truth about her missing fiancé, lost during World War I, and learns many unexpected things along the way. The love of her life is gone. But she refuses to believe he's gone forever — and she needs to know for sure.",
+    "poster": "https://image.tmdb.org/t/p/w500/jZ3Ir3d69dsyxif8dTVh3DjKzKH.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/vOpm4wQk5qIl8UepoKrpaloqaPC.jpg",
+    "badge": "Top Rated",
+    "trailerKey": "BNx2iuOGVVI",
+    "cast": [
+      "Audrey Tautou",
+      "Gaspard Ulliel",
+      "Dominique Pinon",
+      "Chantal Neuwirth",
+      "André Dussollier"
+    ]
+  },
+  {
+    "id": "tt0387131",
+    "title": "The Constant Gardener",
+    "year": 2005,
+    "runtime": 129,
+    "rating": 7,
+    "genres": [
+      "Drama",
+      "Mystery",
+      "Thriller"
+    ],
+    "overview": "Justin Quayle is a low-level British diplomat who has always gone about his work very quietly, not causing any problems. But after his radical wife Tessa is killed he becomes determined to find out why, thrusting himself into the middle of a very dangerous conspiracy.",
+    "poster": "https://image.tmdb.org/t/p/w500/nkXq7V7mmJVbvwZGr3nxkHo7HkS.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/ldPtMaobGaG7sSrKM1c9Vnd6UGq.jpg",
+    "badge": "Top Rated",
+    "trailerKey": "9FycLyDTCWQ",
+    "cast": [
+      "Ralph Fiennes",
+      "Rachel Weisz",
+      "Danny Huston",
+      "Bill Nighy",
+      "Pete Postlethwaite"
+    ]
+  },
+  {
+    "id": "tt0206634",
+    "title": "Children of Men",
+    "year": 2006,
+    "runtime": 109,
+    "rating": 7.6,
+    "genres": [
+      "Science Fiction",
+      "Thriller",
+      "Action"
+    ],
+    "overview": "In 2027, in a chaotic world in which humans can no longer procreate, a former activist agrees to help transport a miraculously pregnant woman to a sanctuary at sea, where her child's birth may help scientists save the future of humankind.",
+    "poster": "https://image.tmdb.org/t/p/w500/k9IAS4TehZFcKi4HVByxZNPfqex.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/gFGLwUBhVrq0bq4j9DU08xQDRU2.jpg",
+    "badge": "Top Rated",
+    "trailerKey": "2VT2apoX90o",
+    "cast": [
+      "Clive Owen",
+      "Clare-Hope Ashitey",
+      "Chiwetel Ejiofor",
+      "Julianne Moore",
+      "Michael Caine"
+    ]
+  },
+  {
+    "id": "tt0443706",
+    "title": "Zodiac",
+    "year": 2007,
+    "runtime": 157,
+    "rating": 7.5,
+    "genres": [
+      "Crime",
+      "Mystery",
+      "Thriller"
+    ],
+    "overview": "Over the course of a decade, editors of the San Francisco Chronicle entice themselves in the murders of the Zodiac Killer. However, as time runs its course, interest in the case dwindles in the eyes of the professionals. The Killer stops interacting with the public. However, believing he has the answers, an amateur cartoonist from the initial sightings races against time to prevent what he believes is another murder.",
+    "poster": "https://image.tmdb.org/t/p/w500/6YmeO4pB7XTh8P8F960O1uA14JO.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/3zCPI4JFc54xvLaJ71oI2KoP3az.jpg",
+    "badge": "Trending",
+    "trailerKey": "yNncHPl1UXg",
+    "cast": [
+      "Jake Gyllenhaal",
+      "Mark Ruffalo",
+      "Anthony Edwards",
+      "Robert Downey Jr.",
+      "Chloë Sevigny"
+    ]
+  },
+  {
+    "id": "tt0480249",
+    "title": "I Am Legend",
+    "year": 2007,
+    "runtime": 101,
+    "rating": 7.2,
+    "genres": [
+      "Drama",
+      "Science Fiction",
+      "Thriller"
+    ],
+    "overview": "Robert Neville is a scientist who was unable to stop the spread of the terrible virus that was incurable and man-made. Immune, Neville is now the last human survivor in what is left of New York City and perhaps the world. For three years, Neville has faithfully sent out daily radio messages, desperate to find any other survivors who might be out there. But he is not alone.",
+    "poster": "https://image.tmdb.org/t/p/w500/iPDkaSdKk2jRLTM65UOEoKtsIZ8.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/ePgD1cwmklyrFBjl6z96IuixuSY.jpg",
+    "badge": "Top Rated",
+    "trailerKey": "4uDU6SUpr8k",
+    "cast": [
+      "Will Smith",
+      "Alice Braga",
+      "Charlie Tahan",
+      "Dash Mihok",
+      "Salli Richardson-Whitfield"
+    ]
+  },
+  {
+    "id": "tt1010048",
+    "title": "Slumdog Millionaire",
+    "year": 2008,
+    "runtime": 121,
+    "rating": 7.7,
+    "genres": [
+      "Drama",
+      "Romance"
+    ],
+    "overview": "A teenager reflects on his life after being accused of cheating on the Indian version of \"Who Wants to be a Millionaire?\".",
+    "poster": "https://image.tmdb.org/t/p/w500/5leCCi7ZF0CawAfM5Qo2ECKPprc.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/1wZoVT9RJsZmNjg8CecXqSgFUd9.jpg",
+    "badge": "Top Rated",
+    "trailerKey": "AIzbwV7on6Q",
+    "cast": [
+      "Dev Patel",
+      "Freida Pinto",
+      "Madhur Mittal",
+      "Anil Kapoor",
+      "Mahesh Manjrekar"
+    ]
+  },
+  {
+    "id": "tt1013753",
+    "title": "Milk",
+    "year": 2008,
+    "runtime": 128,
+    "rating": 7.2,
+    "genres": [
+      "History",
+      "Drama"
+    ],
+    "overview": "The true story of Harvey Milk, the first openly gay man ever elected to public office. In San Francisco in the late 1970s, Harvey Milk becomes an activist for gay rights and inspires others to join him in his fight for equal rights that should be available to all Americans.",
+    "poster": "https://image.tmdb.org/t/p/w500/ot4ImF4b7QbS6XsTdMH3pWxNmX2.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/8rBBojmT5vwkuVh2hFWBkbWtlBX.jpg",
+    "badge": "Top Rated",
+    "trailerKey": "0rMzrruIIm8",
+    "cast": [
+      "Sean Penn",
+      "Emile Hirsch",
+      "Josh Brolin",
+      "Diego Luna",
+      "James Franco"
+    ]
+  },
+  {
+    "id": "tt1504320",
+    "title": "The King's Speech",
+    "year": 2010,
+    "runtime": 118,
+    "rating": 7.7,
+    "genres": [
+      "Drama",
+      "History"
+    ],
+    "overview": "The King's Speech tells the story of the man who became King George VI, the father of Queen Elizabeth II. After his brother abdicates, George ('Bertie') reluctantly assumes the throne. Plagued by a dreaded stutter and considered unfit to be king, Bertie engages the help of an unorthodox speech therapist named Lionel Logue. Through a set of unexpected techniques, and as a result of an unlikely friendship, Bertie is able to find his voice and boldly lead the country into war.",
+    "poster": "https://image.tmdb.org/t/p/w500/pVNKXVQFukBaCz6ML7GH3kiPlQP.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/m4MGxxEgAMqIX9x8MCg5pYeyYjU.jpg",
+    "badge": "Top Rated",
+    "trailerKey": "HXMqX9s67kY",
+    "cast": [
+      "Colin Firth",
+      "Geoffrey Rush",
+      "Helena Bonham Carter",
+      "Guy Pearce",
+      "Timothy Spall"
+    ]
+  },
+  {
+    "id": "tt1285016",
+    "title": "The Social Network",
+    "year": 2010,
+    "runtime": 121,
+    "rating": 7.4,
+    "genres": [
+      "Drama"
+    ],
+    "overview": "In 2003, Harvard undergrad and computer programmer Mark Zuckerberg begins work on a new concept that eventually turns into the global social network known as Facebook. Six years later, Mark is one of the youngest billionaires ever, but his unprecedented success leads to both personal and legal complications when he ends up on the receiving end of two lawsuits, one involving his former friend.",
+    "poster": "https://image.tmdb.org/t/p/w500/n0ybibhJtQ5icDqTp8eRytcIHJx.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/1PXwh3nJzgRkkYnqfWInJNypeL4.jpg",
+    "badge": "Trending",
+    "trailerKey": "rBCNU0XT9GY",
+    "cast": [
+      "Jesse Eisenberg",
+      "Andrew Garfield",
+      "Armie Hammer",
+      "Justin Timberlake",
+      "Rooney Mara"
+    ]
+  },
+  {
+    "id": "tt1205489",
+    "title": "Gran Torino",
+    "year": 2008,
+    "runtime": 116,
+    "rating": 8,
+    "genres": [
+      "Drama"
+    ],
+    "overview": "Disgruntled Korean War veteran Walt Kowalski sets out to reform his neighbor, Thao Lor, a Hmong teenager who tried to steal Kowalski's prized possession: a 1972 Gran Torino.",
+    "poster": "https://image.tmdb.org/t/p/w500/zUybYvxWdAJy5hhYovsXtHSWI1l.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/1uyDZmTjUQsbflqfkUJZvAGV3bv.jpg",
+    "badge": "Top Rated",
+    "trailerKey": "F8zue_BzNsw",
+    "cast": [
+      "Clint Eastwood",
+      "Christopher Carley",
+      "Bee Vang",
+      "Ahney Her",
+      "Brian Haley"
+    ]
+  },
+  {
+    "id": "tt0964517",
+    "title": "The Fighter",
+    "year": 2010,
+    "runtime": 116,
+    "rating": 7.4,
+    "genres": [
+      "Drama"
+    ],
+    "overview": "Boxer \"Irish\" Micky Ward's unlikely road to the world light welterweight title. His Rocky-like rise was shepherded by half-brother Dicky, a boxer-turned-trainer who rebounded in life after nearly being KO'd by drugs and crime.",
+    "poster": "https://image.tmdb.org/t/p/w500/xfsFerGhO1h6rLk8vwLgMyQ8WVJ.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/2kqmEQZqime0G3ULgrKtAq3WVdH.jpg",
+    "badge": "Top Rated",
+    "trailerKey": "LRIZ4mCi5Ps",
+    "cast": [
+      "Mark Wahlberg",
+      "Christian Bale",
+      "Amy Adams",
+      "Melissa Leo",
+      "Mickey O'Keefe"
+    ]
+  },
+  {
+    "id": "tt1560747",
+    "title": "The Master",
+    "year": 2012,
+    "runtime": 137,
+    "rating": 7.1,
+    "genres": [
+      "Drama"
+    ],
+    "overview": "Freddie, a volatile, heavy-drinking veteran who suffers from post-traumatic stress disorder, finds some semblance of a family when he stumbles onto the ship of Lancaster Dodd, the charismatic leader of a new \"religion\" he forms after World War II.",
+    "poster": "https://image.tmdb.org/t/p/w500/rUSjbyvYWN9H4az8xt0tDtU7I6v.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/6vvt0ghvrrzEB8Z1BLvmHOWUdxw.jpg",
+    "badge": "Top Rated",
+    "trailerKey": "RApl06pYIuU",
+    "cast": [
+      "Joaquin Phoenix",
+      "Philip Seymour Hoffman",
+      "Amy Adams",
+      "Rami Malek",
+      "Laura Dern"
+    ]
+  },
+  {
+    "id": "tt2278388",
+    "title": "The Grand Budapest Hotel",
+    "year": 2014,
+    "runtime": 100,
+    "rating": 8,
+    "genres": [
+      "Comedy",
+      "Drama"
+    ],
+    "overview": "The Grand Budapest Hotel tells of a legendary concierge at a famous European hotel between the wars and his friendship with a young employee who becomes his trusted protégé. The story involves the theft and recovery of a priceless Renaissance painting, the battle for an enormous family fortune and the slow and then sudden upheavals that transformed Europe during the first half of the 20th century.",
+    "poster": "https://image.tmdb.org/t/p/w500/zOVCqKUzjFKqa1eDMcOzvXwthY4.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/9udCLTxTFl28RxnK8Q05E154ZGa.jpg",
+    "badge": "Top Rated",
+    "trailerKey": "G1jG8HUY4zI",
+    "cast": [
+      "Ralph Fiennes",
+      "F. Murray Abraham",
+      "Mathieu Amalric",
+      "Adrien Brody",
+      "Willem Dafoe"
+    ]
+  },
+  {
+    "id": "tt1675434",
+    "title": "The Intouchables",
+    "year": 2011,
+    "runtime": 113,
+    "rating": 8.3,
+    "genres": [
+      "Drama",
+      "Comedy"
+    ],
+    "overview": "A true story of two men who should never have met – a quadriplegic aristocrat who was injured in a paragliding accident and a young man from the projects.",
+    "poster": "https://image.tmdb.org/t/p/w500/1QU7HKgsQbGpzsJbJK4pAVQV9F5.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/cK070s3Qdn1Ib7Gq8RgIyJKgvu3.jpg",
+    "badge": "Trending",
+    "trailerKey": "dvdJ--DV0Uo",
+    "cast": [
+      "François Cluzet",
+      "Omar Sy",
+      "Anne Le Ny",
+      "Audrey Fleurot",
+      "Joséphine de Meaux"
+    ]
+  },
+  {
+    "id": "tt1853728",
+    "title": "Django Unchained",
+    "year": 2012,
+    "runtime": 165,
+    "rating": 8.2,
+    "genres": [
+      "Drama",
+      "Western"
+    ],
+    "overview": "With the help of a German bounty hunter, a freed slave sets out to rescue his wife from a brutal Mississippi plantation owner.",
+    "poster": "https://image.tmdb.org/t/p/w500/7oWY8VDWW7thTzWh3OKYRkWUlD5.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/2oZklIzUbvZXXzIFzv7Hi68d6xf.jpg",
+    "badge": "Top Rated",
+    "trailerKey": "_iH0UBYDI4g",
+    "cast": [
+      "Jamie Foxx",
+      "Christoph Waltz",
+      "Leonardo DiCaprio",
+      "Kerry Washington",
+      "Samuel L. Jackson"
+    ]
+  },
+  {
+    "id": "tt1024648",
+    "title": "Argo",
+    "year": 2012,
+    "runtime": 120,
+    "rating": 7.3,
+    "genres": [
+      "Drama",
+      "Thriller"
+    ],
+    "overview": "As the Iranian revolution reaches a boiling point, a CIA 'exfiltration' specialist concocts a risky plan to free six Americans who have found shelter at the home of the Canadian ambassador.",
+    "poster": "https://image.tmdb.org/t/p/w500/m5gPWFZFIp4UJFABgWyLkbXv8GX.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/iVk4mVKwNE66JbBcoDwcYFvuUXM.jpg",
+    "badge": "Top Rated",
+    "trailerKey": "3RrtxIci4T0",
+    "cast": [
+      "Ben Affleck",
+      "Bryan Cranston",
+      "Alan Arkin",
+      "John Goodman",
+      "Victor Garber"
+    ]
+  },
+  {
+    "id": "tt1392190",
+    "title": "Mad Max: Fury Road",
+    "year": 2015,
+    "runtime": 121,
+    "rating": 7.6,
+    "genres": [
+      "Action",
+      "Adventure",
+      "Science Fiction"
+    ],
+    "overview": "An apocalyptic story set in the furthest reaches of our planet, in a stark desert landscape where humanity is broken, and most everyone is crazed fighting for the necessities of life. Within this world exist two rebels on the run who just might be able to restore order.",
+    "poster": "https://image.tmdb.org/t/p/w500/hA2ple9q4qnwxp3hKVNhroipsir.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/uT895WNwm0aIJRtGizcQhrejWUo.jpg",
+    "badge": "Trending",
+    "trailerKey": "MonFNCgK4WE",
+    "cast": [
+      "Tom Hardy",
+      "Charlize Theron",
+      "Nicholas Hoult",
+      "Hugh Keays-Byrne",
+      "Josh Helman"
+    ]
+  },
+  {
+    "id": "tt1663202",
+    "title": "The Revenant",
+    "year": 2015,
+    "runtime": 157,
+    "rating": 7.5,
+    "genres": [
+      "Western",
+      "Drama",
+      "Adventure"
+    ],
+    "overview": "In the 1820s, a frontiersman, Hugh Glass, sets out on a path of vengeance against those who left him for dead after a bear mauling.",
+    "poster": "https://image.tmdb.org/t/p/w500/ji3ecJphATlVgWNY0B0RVXZizdf.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/mNQtUJv1F3u0uSKILFrGjIHqkxx.jpg",
+    "badge": "Top Rated",
+    "trailerKey": "EhffABvfAW0",
+    "cast": [
+      "Leonardo DiCaprio",
+      "Tom Hardy",
+      "Domhnall Gleeson",
+      "Will Poulter",
+      "Forrest Goodluck"
+    ]
+  },
+  {
+    "id": "tt1798709",
+    "title": "Her",
+    "year": 2013,
+    "runtime": 126,
+    "rating": 7.8,
+    "genres": [
+      "Romance",
+      "Science Fiction",
+      "Drama"
+    ],
+    "overview": "In the not so distant future, Theodore, a lonely writer, purchases a newly developed operating system designed to meet the user's every need. To Theodore's surprise, a romantic relationship develops between him and his operating system. This unconventional love story blends science fiction and romance in a sweet tale that explores the nature of love and the ways that technology isolates and connects us all.",
+    "poster": "https://image.tmdb.org/t/p/w500/eCOtqtfvn7mxGl6nfmq4b1exJRc.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/sPPsR9f4K0movWVQ99u4uMqFzEL.jpg",
+    "badge": "Top Rated",
+    "trailerKey": "ne6p6MfLBxc",
+    "cast": [
+      "Joaquin Phoenix",
+      "Scarlett Johansson",
+      "Lynn Adrianna",
+      "Lisa Renee Pitts",
+      "Gabe Gomez"
+    ]
+  },
+  {
+    "id": "tt6751668",
+    "title": "Parasite",
+    "year": 2019,
+    "runtime": 133,
+    "rating": 8.5,
+    "genres": [
+      "Comedy",
+      "Thriller",
+      "Drama"
+    ],
+    "overview": "All unemployed, Ki-taek's family takes peculiar interest in the wealthy and glamorous Parks for their livelihood until they get entangled in an unexpected incident.",
+    "poster": "https://image.tmdb.org/t/p/w500/7IiTTgloJzvGI1TAYymCfbfl3vT.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/wCuUKiRaz0wEESsYqmQy005xvTE.jpg",
+    "badge": "Top Rated",
+    "trailerKey": "bM9QabAojCg",
+    "cast": [
+      "Song Kang-ho",
+      "Lee Sun-kyun",
+      "Cho Yeo-jeong",
+      "Choi Woo-shik",
+      "Park So-dam"
+    ]
+  }
+]

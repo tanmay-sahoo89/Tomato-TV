@@ -1,0 +1,28 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* { scrollbar-width: thin; scrollbar-color: #e50914 #141414; }
+
+.hide-scrollbar::-webkit-scrollbar { display: none; }
+.hide-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+
+.shimmer-bg {
+  position: relative;
+  overflow: hidden;
+  background: #1f1f1f;
+}
+.shimmer-bg::after {
+  content: "";
+  position: absolute; inset: 0;
+  transform: translateX(-100%);
+  background: linear-gradient(90deg, transparent, rgba(255,255,255,0.06), transparent);
+  animation: shimmer 1.5s infinite;
+}
+
+.text-gradient {
+  background: linear-gradient(90deg, #fff, #ff4d5e);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
